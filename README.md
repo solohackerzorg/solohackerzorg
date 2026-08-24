@@ -237,31 +237,7 @@ Exploring the use of AI and modern computing methodologies in education, includi
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<a href="https://github.com/solohackerzorg">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=solohackerzorg&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Muhammad Naseer's GitHub Statistics" />
-</a>
-
-<a href="https://github.com/solohackerzorg">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=solohackerzorg&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Muhammad Naseer's Most Used Languages" />
-</a>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=solohackerzorg&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies" />
-
-</div>
-
----
 
 ## 📈 Contribution Activity
 
