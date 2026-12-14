@@ -36,22 +36,11 @@ ASTRIV, the Academy of Science, Technology & Research for Innovative Vision, is 
 
 The main goal has always been clear: **remove the gap between students and companies, and become the bridge between everything that should already be connected.** Students and schools. Schools and technology. Talent and opportunity. Learning and earning. Pakistan's young people and the future they are repeatedly promised but rarely prepared for.
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0B1F3A','primaryTextColor':'#FFFFFF','primaryBorderColor':'#22D3EE','lineColor':'#22D3EE','secondaryColor':'#111827','tertiaryColor':'#082F2E','fontFamily':'Arial'}}}%%
-flowchart LR
-    A["Students"] --> C{"ASTRIV<br/>THE BRIDGE"}
-    B["Schools"] --> C
-    C --> D["Companies"]
-    C --> E["Careers"]
-    C --> F["Opportunity"]
-    classDef start fill:#111827,stroke:#94A3B8,color:#F8FAFC,stroke-width:1.6px
-    classDef bridge fill:#0B1F3A,stroke:#FACC15,color:#FFFFFF,stroke-width:3px
-    classDef endNode fill:#082F2E,stroke:#2DD4BF,color:#ECFDF5,stroke-width:1.8px
-    class A,B start
-    class C bridge
-    class D,E,F endNode
-    linkStyle default stroke:#22D3EE,stroke-width:2px
-```
+<div align="center">
+
+<img src="assets/diagram-bridge.svg" width="100%" alt="Animated ASTRIV bridge diagram connecting students and schools to companies, careers and opportunity" />
+
+</div>
 
 
 **ASTRIV School System** is where the foundation is built. It is a Montessori and primary school in Islamabad centred on reading, project based learning, STEAM, coding, character and leadership. We do not want children trained only to repeat the correct answer. We want them to ask better questions, understand what they are reading, build with their hands, speak with confidence and grow into people who can think for themselves.
@@ -66,34 +55,11 @@ Our **institutional software** serves the schools working behind the scenes. It 
 
 ASTRIV also operates as an agency. Through our **agency practice**, we work on artificial intelligence and machine learning, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in Pakistan, the UK and the USA. The agency keeps ASTRIV close to the market it is preparing students for. We do not study the gap from a distance. We work on both sides of it.
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0B1F3A','primaryTextColor':'#FFFFFF','primaryBorderColor':'#22D3EE','lineColor':'#22D3EE','secondaryColor':'#111827','tertiaryColor':'#082F2E','fontFamily':'Arial'}}}%%
-mindmap
-  root((ASTRIV))
-    Foundation
-      ASTRIV School System
-      Institutional Software
-    Learning
-      Vision Forge
-      Adaptive pathways
-      Parent visibility
-    Direction
-      Gradentia AI
-      Career roadmaps
-      Student strengths
-    Connection
-      Community and Careers
-      Training
-      Internships
-      Certificate verification
-    Voice
-      Knowledge Nexus
-      NextEdge
-    Market
-      Agency Practice
-      Companies
-      Real work
-```
+<div align="center">
+
+<img src="assets/diagram-ecosystem.svg" width="100%" alt="Animated ASTRIV ecosystem diagram" />
+
+</div>
 
 ASTRIV will always be a project in continuity and learning. It is not finished, and anyone building honestly in education should be suspicious of the word finished. Students change. Technology changes. Markets change. We keep learning, we keep correcting, and we keep making the bridge stronger.
 
@@ -101,27 +67,11 @@ ASTRIV will always be a project in continuity and learning. It is not finished, 
 
 My work moves between artificial intelligence, data, software engineering and cybersecurity because those fields now decide who gets power, who gets opportunity and who gets exposed.
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0B1F3A','primaryTextColor':'#FFFFFF','primaryBorderColor':'#22D3EE','lineColor':'#22D3EE','secondaryColor':'#111827','tertiaryColor':'#082F2E','fontFamily':'Arial'}}}%%
-mindmap
-  root((Muhammad Naseer))
-    Artificial Intelligence
-      Machine learning
-      Data analytics
-      Intelligent products
-    Software Engineering
-      Web applications
-      System architecture
-      Reliable systems
-    Cybersecurity
-      Penetration testing
-      OSINT
-      Trusted technology
-    Operating Principle
-      Build
-      Secure
-      Question
-```
+<div align="center">
+
+<img src="assets/diagram-pillars.svg" width="100%" alt="Animated diagram of artificial intelligence, software engineering and cybersecurity" />
+
+</div>
 
 In machine learning and data, I work with Python, scikit-learn, Pandas, NumPy and SciPy across regression, classification, KNN, decision trees, support vector machines, logistic regression and model evaluation. I work with SQL, Power BI, MySQL, MariaDB and Oracle to clean data, analyse it properly and turn it into decisions instead of decoration. A model that cannot be explained, evaluated or trusted is not intelligence. It is theatre with mathematics.
 
@@ -145,20 +95,11 @@ IBM Data Science Specialization. IBM Machine Learning with Python, with Honors. 
 
 I am focused on machine learning, data engineering and AI products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0B1F3A','primaryTextColor':'#FFFFFF','primaryBorderColor':'#22D3EE','lineColor':'#22D3EE','secondaryColor':'#111827','tertiaryColor':'#082F2E','fontFamily':'Arial'}}}%%
-flowchart LR
-    A(["LEARN"]) -->|"apply"| B(["BUILD"])
-    B -->|"test"| C(["BREAK"])
-    C -->|"analyse"| D(["UNDERSTAND"])
-    D -->|"refine"| E(["IMPROVE"])
-    E -->|"repeat"| A
-    classDef step fill:#0B1F3A,stroke:#22D3EE,color:#FFFFFF,stroke-width:2px
-    classDef hot fill:#3B0764,stroke:#FACC15,color:#FFFFFF,stroke-width:2.5px
-    class A,B,D,E step
-    class C hot
-    linkStyle default stroke:#22D3EE,stroke-width:2px
-```
+<div align="center">
+
+<img src="assets/diagram-loop.svg" width="100%" alt="Animated Learn Build Break Understand Improve operating loop" />
+
+</div>
 
 > The mission is not complicated. Remove the gap. Build the bridge. Prepare students for the world as it is, then give them the ability to change it.
 
