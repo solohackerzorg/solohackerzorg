@@ -1,96 +1,58 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Muhammad Naseer — AI, Cybersecurity, Education Technology" width="100%" />
-
-<br />
-
-<a href="https://www.linkedin.com/in/realmuhammadnaseer">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<img src="https://img.shields.io/badge/Islamabad-Pakistan-14532D?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Islamabad, Pakistan" />
+<img src="assets/banner.svg" alt="Muhammad Naseer, AI, Cybersecurity, Education Technology" width="100%" />
 
 </div>
 
-<br />
+Hi, I am Muhammad Naseer from Islamabad. I work in AI, cybersecurity and education technology. Most days I am building something, testing something, or writing about the problems I keep seeing around me.
 
-I build at the intersection of **artificial intelligence, cybersecurity and education**. Most of my work is practical: tools that automate repetitive work, systems that help institutions run better, and security research that starts from how things actually break.
+You can also find me on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer), where I write about Pakistan's digital economy, freelancing, education and careers.
 
-I also write about Pakistan's digital economy, freelancing and education, because technology only matters if the people expected to use it can actually earn, learn and build with it.
+## ASTRIV
 
----
+I am the founder of ASTRIV, the Academy of Science, Technology & Research for Innovative Vision.
 
-## What I'm building
+The main goal behind ASTRIV is simple. There is a big gap between students and companies. Students finish their studies without knowing what the market actually needs, and companies keep saying they cannot find the right people. Both sides are struggling, and nobody is properly connecting them.
 
-> ### ASTRIV — Academy of Science, Technology & Research for Innovative Vision
->
-> A full education and technology ecosystem based in Islamabad, not a single product and not just an LMS. ASTRIV brings together a physical school, AI products, institutional software, publishing, community learning and an agency practice under one roof, so that education, technology and enterprise reinforce each other instead of sitting in separate silos.
->
-> - **ASTRIV School System** — an AI-integrated Montessori and primary school in Islamabad built on project-based learning, with reading, STEAM and coding woven into the curriculum alongside character and leadership development.
-> - **Gradentia AI** — a human-potential intelligence platform, currently in early access, that profiles students and builds personalised career and learning roadmaps for students, parents and schools.
-> - **Vision Forge** — an adaptive learning platform with skill trees and parent dashboards for enrolled learners.
-> - **Institutional software** — an offline-first school management suite with double-entry fee ledgers, automated date sheets and print-ready academic documents, designed for institutions that cannot rely on constant connectivity.
-> - **Knowledge Nexus** — the digital media and automation division, producing educational content and automation workflows.
-> - **NextEdge** — ASTRIV's publishing arm, covering technology, education and ideas.
-> - **Community and careers** — training, internships, community learning and certificate verification.
-> - **Agency practice** — client services across AI/ML development, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in the UK, USA and Pakistan.
->
-> I founded ASTRIV out of a simple frustration: classrooms in Pakistan reward memory over meaning and grades over growth. The aim was never to decorate that system with technology, but to rebuild it, so a generation learns to think freely, create fearlessly and live purposefully. That is why ASTRIV is built as an ecosystem and a movement, not as a company selling one product.
->
-> *Bridging Minds, Building Futures.*
+ASTRIV exists to remove that gap. We want to be the bridge between students, schools, companies and everything in between.
 
----
+That is why ASTRIV is not one product. It is a full ecosystem:
 
-## Where I work
+- **ASTRIV School System** is our school in Islamabad for Montessori and primary classes. We focus on project based learning, reading, STEAM, coding, character and leadership.
+- **Gradentia AI** helps students understand themselves better and plan their career and learning path. It is in early access right now.
+- **Vision Forge** is our adaptive learning platform for enrolled students, with skill trees and dashboards for parents.
+- Our **school management software** works offline first, because many institutions here cannot depend on internet all day. It handles fees with proper double entry ledgers, date sheets and print ready documents.
+- **Knowledge Nexus** looks after our digital media and automation work.
+- **NextEdge** is where we publish our writing on technology, education and ideas.
+- We also run training, internships and community learning, and we verify the certificates we issue.
+- On the agency side, we work with clients on AI and machine learning, websites, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting, and business registration in the UK, USA and Pakistan.
 
-| | Area | Focus |
-| :--- | :--- | :--- |
-| 🤖 | **AI & machine learning** | Regression, classification, KNN, decision trees, SVM, logistic regression, model evaluation |
-| 📊 | **Data & analytics** | Data cleaning, exploratory analysis, SQL analytics, dashboards, business intelligence |
-| 🔐 | **Cybersecurity** | Web application security, penetration testing, vulnerability research, OSINT, digital forensics, CTFs |
-| 💻 | **Software engineering** | System architecture, Python automation, web applications, algorithms and data structures |
+I started ASTRIV because I was tired of classrooms where memory matters more than meaning. Students were trained to repeat answers, not to think. I did not want to just add technology on top of that system. I wanted to help rebuild it.
 
-<div align="center">
+ASTRIV will always be a project in continuity and learning. It is not finished, and honestly it should never feel finished. We keep learning, we keep fixing, and we keep building the bridge a little stronger.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+Bridging Minds, Building Futures.
 
-`NumPy` · `Pandas` · `SciPy` · `scikit-learn` · `Power BI` · `MySQL` · `MariaDB` · `Oracle` · `Git`
+## My work
 
-</div>
+My technical work mostly sits in a few areas:
 
----
+- **AI and machine learning:** regression, classification, KNN, decision trees, SVM, logistic regression and model evaluation
+- **Data:** cleaning, exploratory analysis, SQL, dashboards and business intelligence
+- **Cybersecurity:** web application security, penetration testing, vulnerability research, OSINT, digital forensics and CTFs
+- **Software:** Python automation, web applications, system architecture, algorithms and data structures
 
-## Writing
-
-I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about **Pakistan's digital economy, freelancing, education, careers and artificial intelligence**. The recurring questions are simple ones: who actually gets to earn from technology here, who gets left behind by the system around it, and what would have to change for students, freelancers and builders to have a fair shot.
-
----
+Tools I use often: Python, SQL, JavaScript, TypeScript, React, Next.js, Node.js, Linux, NumPy, Pandas, SciPy, scikit-learn, Power BI, MySQL, MariaDB, Oracle and Git.
 
 ## Background
 
-- **Founder & Chairperson, ASTRIV** — Education and technology ecosystem spanning an AI-integrated school system, Gradentia AI, Vision Forge, institutional software, media and automation, NextEdge publishing, community learning, and agency services in AI, web, cloud, cybersecurity, marketing, consulting and business registration.
-- **Founding Board Member, VoiD Phantoms** — Cybersecurity organisation working on CTF challenges, security research and threat analysis.
-- **OSINT and development work** — Has worked with multiple organisations on OSINT and development projects; the details of that work cannot be shared publicly.
-- **Certifications** — IBM Data Science Specialization · IBM Machine Learning with Python (Honors) · IBM Supervised Machine Learning · DigiSkills Data Analytics & Business Intelligence · HackerRank Advanced SQL · HackerRank Software Engineer
-
----
+- Founder and Chairperson at ASTRIV
+- Founding board member at VoiD Phantoms, where we work on CTF challenges, security research and threat analysis
+- I have also worked with multiple organisations on OSINT and development projects. I cannot share the details of that work publicly.
+- Certifications include IBM Data Science, IBM Machine Learning with Python with Honors, IBM Supervised Machine Learning, DigiSkills Data Analytics and Business Intelligence, HackerRank Advanced SQL and HackerRank Software Engineer
 
 ## Currently
 
-Exploring machine learning, data engineering and AI-powered products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
+Right now I am exploring machine learning, data engineering and AI products for education. On the security side I spend time on web security, OSINT, cryptography, reverse engineering and binary exploitation.
 
-<br />
-
-<div align="center">
-
-### Build. Break. Learn. Improve.
-
-Open to conversations on **AI, cybersecurity and EdTech**.
-
-</div>
+If you want to talk about AI, cybersecurity or education technology, feel free to reach out.
