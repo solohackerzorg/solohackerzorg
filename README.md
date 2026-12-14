@@ -1,53 +1,39 @@
 <div align="center">
 
-<img src="assets/newspaper-masthead.svg" width="100%" alt="Muhammad Naseer. The Man Building the Bridge. Muhammad Naseer, Founder and Chairperson of ASTRIV." />
+<img src="assets/monogram-hero.svg" width="100%" alt="MN monogram. Muhammad Naseer, Founder and Chairperson of ASTRIV. AI, Cybersecurity, Education Technology, Islamabad." />
 
-**Vol. I · Islamabad Edition** &nbsp;|&nbsp; **AI · Cybersecurity · Education Technology** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer)
+<br />
 
-*Inside today: Front Page · The Bridge · Editorial · The Record · Technical Section · Opinion · Credentials · Late Edition*
+[LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) &nbsp;·&nbsp; Islamabad, Pakistan
 
 </div>
 
----
+<br />
 
-## Front Page
+## Profile
 
-**ISLAMABAD.** Muhammad Naseer is the Founder and Chairperson of **ASTRIV**, the Academy of Science, Technology & Research for Innovative Vision. He works in artificial intelligence, cybersecurity and education technology, and most days he is building something, testing something, or writing about the problems he keeps seeing around him.
+Muhammad Naseer is the Founder and Chairperson of **ASTRIV**, the Academy of Science, Technology & Research for Innovative Vision. He works across artificial intelligence, cybersecurity and education technology, building institutions and products while writing publicly on Pakistan's digital economy, freelancing, education and careers.
 
-His central argument is a simple one. There is a big gap between students and companies. Students finish their studies without knowing what the market actually needs, and companies keep saying they cannot find the right people. Both sides are struggling, and nobody is properly connecting them.
+## ASTRIV
 
-So he built the connection himself.
+ASTRIV was founded to close a structural gap in Pakistan. Students graduate without knowing what the market needs, while companies report they cannot find the right people. ASTRIV exists to remove that gap and serve as the bridge between students, schools, companies and everything in between.
 
-## The Bridge
-
-**ASTRIV** exists to remove that gap and serve as the bridge between students, schools, companies and everything in between.
-
-It is a full ecosystem, not a single product and not just an LMS. Every division is a plank in the bridge, and every plank carries weight:
+It is a full ecosystem, not a single product:
 
 | Division | Mandate |
 | :--- | :--- |
 | **ASTRIV School System** | Montessori and primary education in Islamabad, built on project based learning, reading, STEAM, coding, character and leadership |
 | **Gradentia AI** | Career guidance and learning roadmaps for students, parents and schools, currently in early access |
-| **Vision Forge** | Adaptive learning platform with skill trees and parent dashboards for enrolled learners |
-| **Institutional Software** | Offline first school management, double entry fee ledgers, automated date sheets and print ready academic documents |
-| **Knowledge Nexus** | Digital media and automation division |
+| **Vision Forge** | Adaptive learning platform with skill trees and parent dashboards |
+| **Institutional Software** | Offline first school management, double entry fee ledgers, date sheets and print ready academic documents |
+| **Knowledge Nexus** | Digital media and automation |
 | **NextEdge** | Publishing on technology, education and ideas |
 | **Community and Careers** | Training, internships, community learning and certificate verification |
 | **Agency Practice** | AI and machine learning, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in the UK, USA and Pakistan |
 
-## Editorial
+ASTRIV began as a response to classrooms that rewarded memory over meaning. Students were trained to repeat answers, not to think. It will always remain a project in continuity and learning: never finished, always building the bridge a little stronger.
 
-ASTRIV began as a response to classrooms that rewarded memory over meaning and grades over growth.
-
-<img src="assets/pull-quote.svg" width="100%" alt="Students were trained to repeat answers, not to think. The founder, on why ASTRIV exists." />
-
-The aim was never to decorate that system with technology. The aim was to help rebuild it, so a generation learns to think freely, create fearlessly and live purposefully.
-
-ASTRIV will always be a project in continuity and learning. It is not finished, and honestly it should never feel finished. We keep learning, we keep fixing, and we keep building the bridge a little stronger.
-
-*The Editors*
-
-## The Record
+## Leadership
 
 **Founder and Chairperson, ASTRIV**
 Strategy, product direction and ecosystem leadership across education, AI products, institutional software, media, publishing and agency services.
@@ -56,45 +42,42 @@ Strategy, product direction and ecosystem leadership across education, AI produc
 Cybersecurity organisation focused on CTF challenges, security research and threat analysis.
 
 **Government and Semi Government Engagements**
-OSINT and development projects delivered for multiple government and semi government organisations. That work remains confidential, so the details stay with the organisations involved.
+OSINT and development projects delivered for multiple government and semi government organisations. That work remains confidential.
 
-## Technical Section
+## Expertise
 
-| Desk | Coverage |
-| :--- | :--- |
-| **Artificial Intelligence** | Regression, classification, KNN, decision trees, SVM, logistic regression, model evaluation |
-| **Data and Analytics** | Data cleaning, exploratory analysis, SQL analytics, dashboards, business intelligence |
-| **Cybersecurity** | Web application security, penetration testing, vulnerability research, OSINT, digital forensics, CTFs |
-| **Software Engineering** | Python automation, web applications, system architecture, algorithms and data structures |
+**Artificial Intelligence and Machine Learning**
+Regression, classification, KNN, decision trees, SVM, logistic regression and model evaluation. Python, scikit-learn, NumPy, Pandas and SciPy.
 
-**Tools of the trade:** Python · TypeScript · JavaScript · React · Next.js · Node.js · Linux · SQL · Git · scikit-learn · Pandas · NumPy · Power BI · MySQL · MariaDB · Oracle
+**Data and Analytics**
+Exploratory analysis, SQL analytics, dashboards and business intelligence. Power BI, MySQL, MariaDB and Oracle.
 
-## Opinion
+**Cybersecurity**
+Web application security, penetration testing, vulnerability research, OSINT, digital forensics and CTFs.
 
-Muhammad writes on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Pakistan's digital economy, freelancing, education, careers and artificial intelligence.
+**Software Engineering**
+Python automation, web applications, system architecture, algorithms and data structures. TypeScript, React, Next.js, Node.js, Linux and Git.
 
-The recurring question is a simple one: who actually gets to earn, learn and build with technology here, and who gets left behind by the system around it? His columns argue for honest numbers, fair access and education that produces thinkers instead of repeaters.
+## Writing
+
+Muhammad writes on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Pakistan's digital economy, freelancing, education, careers and artificial intelligence, examining who gets to earn, learn and build with technology, and who the system leaves behind.
 
 ## Credentials
 
 IBM Data Science Specialization · IBM Machine Learning with Python, Honors · IBM Supervised Machine Learning · DigiSkills Data Analytics and Business Intelligence · HackerRank Advanced SQL · HackerRank Software Engineer
 
-## Late Edition
+## Current Focus
 
-Currently exploring machine learning, data engineering and AI products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
-
-If you are a student trying to cross, a school trying to build, or a company looking for the right people, the bridge is open.
+Machine learning, data engineering and AI products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
 
 <div align="center">
 
----
+<br />
 
 *Build. Break. Learn. Improve.*
 
 **Bridging Minds, Building Futures.**
 
-*Published from Islamabad by Muhammad Naseer, Founder and Chairperson of ASTRIV.*
-
-<img src="assets/signature.svg" width="520" alt="Signed by the owner, Muhammad Naseer, Founder and Chairperson of ASTRIV" />
+<img src="assets/signature.svg" width="520" alt="Signed by Muhammad Naseer, Founder and Chairperson of ASTRIV" />
 
 </div>
