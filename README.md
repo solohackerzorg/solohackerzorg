@@ -1,24 +1,50 @@
+<div align="center">
+
+<sub>FOUNDER · CHAIRPERSON · BUILDER</sub>
+
 # Muhammad Naseer
 
-**Founder and Chairperson, ASTRIV**  
-Artificial intelligence · Cybersecurity · Education technology  
-Islamabad, Pakistan · [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer)
+### Artificial Intelligence &nbsp;·&nbsp; Cybersecurity &nbsp;·&nbsp; Education Technology
+
+**Founder and Chairperson, ASTRIV**
+
+Islamabad, Pakistan &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer)
+
+<br />
+
+[The Problem](#01--pakistan-does-not-have-a-talent-problem-it-has-a-bridge-problem) &nbsp;·&nbsp;
+[ASTRIV](#02--astriv-is-the-bridge) &nbsp;·&nbsp;
+[My Work](#03--i-build-i-secure-i-question) &nbsp;·&nbsp;
+[Writing](#04--i-write-what-others-soften) &nbsp;·&nbsp;
+[Now](#06--what-i-am-building-now)
+
+</div>
 
 ---
 
-## Pakistan does not have a talent problem. It has a bridge problem.
+## 01 · Pakistan does not have a talent problem. It has a bridge problem.
 
 Every year, thousands of students walk out of classrooms carrying degrees, grades and memorised answers, then collide with a market that asks for judgement, skills and proof of work. On the other side, companies complain that they cannot find capable people, while the same capable people are sitting at home sending applications into silence.
 
 That gap is not an accident. It is what happens when education rewards memory over meaning, when careers are chosen by family pressure instead of evidence, when internships exploit instead of train, and when institutions measure success by examination results rather than by what a young person can actually build, solve or lead.
 
-I founded **ASTRIV** to attack that gap directly.
+> I founded **ASTRIV** to attack that gap directly.
 
-## ASTRIV is the bridge
+## 02 · ASTRIV is the bridge
 
 ASTRIV, the Academy of Science, Technology & Research for Innovative Vision, is a full education and technology ecosystem based in Islamabad. It is not a single application. It is not a school with a software subscription attached. It is an attempt to connect the whole journey, from a child's first classroom to a student's career decision, from a school's daily operations to a company's search for people who can do real work.
 
 The main goal has always been clear: **remove the gap between students and companies, and become the bridge between everything that should already be connected.** Students and schools. Schools and technology. Talent and opportunity. Learning and earning. Pakistan's young people and the future they are repeatedly promised but rarely prepared for.
+
+```mermaid
+flowchart LR
+    A["Students"] --> B["ASTRIV"]
+    C["Schools"] --> B
+    B --> D["Companies"]
+    B --> E["Careers"]
+    B --> F["Opportunity"]
+```
+
 
 **ASTRIV School System** is where the foundation is built. It is a Montessori and primary school in Islamabad centred on reading, project based learning, STEAM, coding, character and leadership. We do not want children trained only to repeat the correct answer. We want them to ask better questions, understand what they are reading, build with their hands, speak with confidence and grow into people who can think for themselves.
 
@@ -34,7 +60,7 @@ ASTRIV also operates as an agency. Through our **agency practice**, we work on a
 
 ASTRIV will always be a project in continuity and learning. It is not finished, and anyone building honestly in education should be suspicious of the word finished. Students change. Technology changes. Markets change. We keep learning, we keep correcting, and we keep making the bridge stronger.
 
-## I build, I secure, I question
+## 03 · I build, I secure, I question
 
 My work moves between artificial intelligence, data, software engineering and cybersecurity because those fields now decide who gets power, who gets opportunity and who gets exposed.
 
@@ -44,7 +70,7 @@ In software, I build with Python, TypeScript, JavaScript, React, Next.js and Nod
 
 In cybersecurity, my focus includes web application security, penetration testing, vulnerability research, OSINT, digital forensics and capture the flag challenges. I am a founding board member of **VoiD Phantoms**, a cybersecurity organisation focused on CTFs, security research and threat analysis. I have also worked with multiple government and semi government organisations on OSINT and development projects. That work remains confidential, and it stays that way.
 
-## I write what others soften
+## 04 · I write what others soften
 
 On [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer), I write about Pakistan's digital economy, freelancing, education, careers and artificial intelligence. I write about who actually gets to earn, learn and build with technology in this country, and who is left outside while institutions celebrate progress in press releases.
 
@@ -52,19 +78,25 @@ Unpaid internships are not opportunity when they only train young people to acce
 
 I am not interested in polite confusion. I am interested in honest numbers, fair access and systems that work for the people they claim to serve.
 
-## Credentials
+## 05 · Credentials
 
 IBM Data Science Specialization. IBM Machine Learning with Python, with Honors. IBM Supervised Machine Learning. DigiSkills Data Analytics and Business Intelligence. HackerRank Advanced SQL and Software Engineer certifications.
 
-## What I am building now
+## 06 · What I am building now
 
 I am focused on machine learning, data engineering and AI products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
 
-The mission is not complicated. Remove the gap. Build the bridge. Prepare students for the world as it is, then give them the ability to change it.
+> The mission is not complicated. Remove the gap. Build the bridge. Prepare students for the world as it is, then give them the ability to change it.
 
 ---
 
-*Build. Break. Learn. Improve.*
+<div align="center">
+
+### Build. Break. Learn. Improve.
 
 **Muhammad Naseer**  
 *Founder and Chairperson, ASTRIV*
+
+<sub>BRIDGING MINDS · BUILDING FUTURES</sub>
+
+</div>
