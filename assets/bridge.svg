@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070B14"/><stop offset=".55" stop-color="#111827"/><stop offset="1" stop-color="#1E1B4B"/></linearGradient>
+<linearGradient id="deck" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<style>
+.dot1{animation:cross 9s ease-in-out infinite}
+.dot2{animation:cross 9s ease-in-out -4.5s infinite}
+@keyframes cross{0%{transform:translate(0,0)}50%{transform:translate(760px,-58px)}100%{transform:translate(0,0)}}
+.pulse{animation:p 2.4s ease-in-out infinite}
+@keyframes p{50%{opacity:.25}}
+</style>
+</defs>
+<rect width="1200" height="430" rx="24" fill="url(#bg)"/>
+<circle cx="1050" cy="60" r="170" fill="#7C3AED" opacity=".18"/>
+<circle cx="120" cy="380" r="150" fill="#0EA5E9" opacity=".14"/>
+<text x="600" y="74" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="800" fill="#F8FAFC">Muhammad Naseer</text>
+<text x="600" y="112" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" letter-spacing="3" fill="#CBD5E1">AI · CYBERSECURITY · EDUCATION TECHNOLOGY</text>
+<path d="M120 318 Q600 190 1080 318" fill="none" stroke="url(#deck)" stroke-width="10" stroke-linecap="round"/>
+<g stroke="#64748B" stroke-width="3">
+<path d="M250 282 L250 350"/><path d="M420 248 L420 350"/><path d="M600 236 L600 350"/><path d="M780 248 L780 350"/><path d="M950 282 L950 350"/>
+</g>
+<rect x="70" y="348" width="1060" height="8" rx="4" fill="#334155"/>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<text x="170" y="392" font-size="24" font-weight="700" fill="#7DD3FC">STUDENTS</text>
+<text x="600" y="392" font-size="26" font-weight="800" fill="#C4B5FD">ASTRIV</text>
+<text x="1030" y="392" font-size="24" font-weight="700" fill="#FCD34D">COMPANIES</text>
+</g>
+<circle class="dot1" cx="220" cy="292" r="14" fill="#38BDF8"/>
+<circle class="dot2" cx="220" cy="292" r="10" fill="#F59E0B"/>
+<circle class="pulse" cx="600" cy="236" r="16" fill="#A78BFA"/>
+</svg>
