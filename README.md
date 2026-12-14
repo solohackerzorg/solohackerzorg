@@ -34,6 +34,8 @@ I also write about Pakistan's digital economy, freelancing and education, becaus
 > - **Community and careers** — training, internships, community learning and certificate verification.
 > - **Agency practice** — client services across AI/ML development, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in the UK, USA and Pakistan.
 >
+> I founded ASTRIV out of a simple frustration: classrooms in Pakistan reward memory over meaning and grades over growth. The aim was never to decorate that system with technology, but to rebuild it, so a generation learns to think freely, create fearlessly and live purposefully. That is why ASTRIV is built as an ecosystem and a movement, not as a company selling one product.
+>
 > *Bridging Minds, Building Futures.*
 
 ---
@@ -74,6 +76,7 @@ I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about **Pa
 
 - **Founder & Chairperson, ASTRIV** — Education and technology ecosystem spanning an AI-integrated school system, Gradentia AI, Vision Forge, institutional software, media and automation, NextEdge publishing, community learning, and agency services in AI, web, cloud, cybersecurity, marketing, consulting and business registration.
 - **Founding Board Member, VoiD Phantoms** — Cybersecurity organisation working on CTF challenges, security research and threat analysis.
+- **OSINT and development work** — Has worked with multiple organisations on OSINT and development projects; the details of that work cannot be shared publicly.
 - **Certifications** — IBM Data Science Specialization · IBM Machine Learning with Python (Honors) · IBM Supervised Machine Learning · DigiSkills Data Analytics & Business Intelligence · HackerRank Advanced SQL · HackerRank Software Engineer
 
 ---
