@@ -6,7 +6,7 @@
 
 Islamabad, Pakistan
 
-[LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) · [Website](https://solohackerzorg.github.io/) · [Latest article](https://www.linkedin.com/pulse/30-days-expose-pakistans-digital-fraud-muhammad-n-huizf/)
+[LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) · [Website](https://solohackerzorg.github.io/)
 
 </div>
 
@@ -19,8 +19,6 @@ I also write on Pakistan's digital economy, freelancing and education, because t
 ## What I'm building
 
 **[ASTRIV](https://github.com/solohackerzorg/astriv)** — An educational management and workflow ecosystem for campus administration, fee tracking and student operations, with LLM-assisted pipelines for administrative records, student analytics and curriculum planning.
-
-**[Open-Source](https://github.com/solohackerzorg/Open-Source)** — Python tooling released openly for anyone to run, fork and improve.
 
 **[solohackerzorg.github.io](https://github.com/solohackerzorg/solohackerzorg.github.io)** — My personal site on the web.
 
@@ -48,9 +46,7 @@ I also write on Pakistan's digital economy, freelancing and education, because t
 
 ## Writing
 
-**[30 Days to Expose Pakistan's Digital Fraud](https://www.linkedin.com/pulse/30-days-expose-pakistans-digital-fraud-muhammad-n-huizf/)** — On IT exports, freelancing, payments and why earning in dollars still means begging to receive them.
-
-I write regularly on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Pakistan's digital economy, freelancing and education.
+I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Pakistan's digital economy, freelancing, education, careers and artificial intelligence. The recurring questions are simple ones: who actually gets to earn from technology here, who gets left behind by the system around it, and what would have to change for students, freelancers and builders to have a fair shot.
 
 ## Background
 
@@ -68,6 +64,6 @@ Exploring machine learning, data engineering and AI-powered products for educati
 
 **Build. Break. Learn. Improve.**
 
-Open to conversations on AI, cybersecurity, EdTech and open source.
+Open to conversations on AI, cybersecurity and EdTech.
 
 </div>
