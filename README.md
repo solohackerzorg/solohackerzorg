@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/monogram-hero.svg" width="100%" alt="MN monogram. Muhammad Naseer, Founder and Chairperson of ASTRIV. AI, Cybersecurity, Education Technology, Islamabad." />
+<img src="assets/os-hero.svg" width="100%" alt="Muhammad Naseer profile window. Founder and Chairperson of ASTRIV. AI, Cybersecurity, Education Technology, Islamabad." />
 
 <br />
 
@@ -10,7 +10,7 @@
 
 <br />
 
-## Profile
+## About
 
 Muhammad Naseer is the Founder and Chairperson of **ASTRIV**, the Academy of Science, Technology & Research for Innovative Vision. He works across artificial intelligence, cybersecurity and education technology, building institutions and products while writing publicly on Pakistan's digital economy, freelancing, education and careers.
 

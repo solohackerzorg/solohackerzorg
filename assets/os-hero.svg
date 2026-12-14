@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F172A"/><stop offset=".55" stop-color="#312E81"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient></defs>
+<rect width="1200" height="520" fill="url(#bg)"/>
+<circle cx="1020" cy="70" r="190" fill="#FFFFFF" opacity=".10"/>
+<circle cx="130" cy="460" r="170" fill="#FFFFFF" opacity=".08"/>
+<rect x="190" y="70" width="820" height="330" rx="22" fill="#FFFFFF" opacity=".14"/>
+<rect x="190" y="70" width="820" height="330" rx="22" fill="none" stroke="#FFFFFF" stroke-opacity=".45"/>
+<circle cx="232" cy="108" r="9" fill="#F87171"/><circle cx="264" cy="108" r="9" fill="#FBBF24"/><circle cx="296" cy="108" r="9" fill="#34D399"/>
+<text x="600" y="112" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#E0E7FF">Muhammad Naseer · Profile</text>
+<text x="600" y="218" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#FFFFFF">Muhammad Naseer</text>
+<text x="600" y="272" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#E0E7FF">Founder and Chairperson, ASTRIV</text>
+<text x="600" y="320" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#C7D2FE">AI · Cybersecurity · Education Technology · Islamabad</text>
+<g font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">
+<rect x="330" y="432" width="540" height="58" rx="18" fill="#FFFFFF" opacity=".16"/>
+<text x="405" y="468">About</text><text x="510" y="468">ASTRIV</text><text x="625" y="468">Expertise</text><text x="745" y="468">Writing</text><text x="835" y="468">Contact</text>
+</g>
+</svg>
