@@ -95,4 +95,6 @@ If you are a student trying to cross, a school trying to build, or a company loo
 
 *The Daily Bridge is published from Islamabad by Muhammad Naseer, Founder and Chairperson of ASTRIV.*
 
+<img src="assets/signature.svg" width="520" alt="Signed by the owner, Muhammad Naseer, Founder and Chairperson of ASTRIV" />
+
 </div>
