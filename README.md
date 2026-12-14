@@ -45,7 +45,7 @@ The main goal has always been clear: **remove the gap between students and compa
 
 <div align="center">
 
-<img src="assets/diagram-ecosystem.svg" width="100%" alt="Animated ASTRIV ecosystem diagram with eight connected arms" />
+<img src="assets/diagram-ecosystem-clean.svg" width="100%" alt="Animated ASTRIV ecosystem diagram with eight connected arms" />
 
 </div>
 
@@ -99,7 +99,7 @@ I am focused on machine learning, data engineering and AI products for education
 
 <div align="center">
 
-<img src="assets/diagram-loop.svg" width="100%" alt="Animated operating loop: Learn, Build, Break, Understand, Improve" />
+<img src="assets/diagram-operating-loop-clean.svg" width="100%" alt="Animated operating loop: Learn, Build, Break, Understand, Improve" />
 
 </div>
 
