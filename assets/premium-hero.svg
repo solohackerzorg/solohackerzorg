@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A0A0F"/><stop offset=".6" stop-color="#12121E"/><stop offset="1" stop-color="#1C1917"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B9975B"/><stop offset=".5" stop-color="#E7C873"/><stop offset="1" stop-color="#B9975B"/></linearGradient></defs>
+<rect width="1200" height="400" fill="url(#bg)"/>
+<circle cx="1080" cy="40" r="190" fill="#B9975B" opacity=".10"/>
+<circle cx="90" cy="370" r="140" fill="#7C3AED" opacity=".12"/>
+<rect x="76" y="66" width="52" height="3" fill="url(#gold)"/>
+<text x="76" y="106" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="6" fill="#A8A29E">ISLAMABAD, PAKISTAN</text>
+<text x="74" y="192" font-family="Georgia, serif" font-size="78" fill="#FAFAF9">Muhammad Naseer</text>
+<text x="76" y="246" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="2" fill="#D6D3D1">AI · Cybersecurity · Education Technology</text>
+<text x="76" y="306" font-family="Georgia, serif" font-size="24" font-style="italic" fill="#E7C873">Founder of ASTRIV. Bridging minds, building futures.</text>
+<rect x="0" y="396" width="1200" height="4" fill="url(#gold)"/>
+</svg>

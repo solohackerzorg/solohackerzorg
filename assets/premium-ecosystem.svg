@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect width="1200" height="620" rx="22" fill="#0A0A0F"/>
+<text x="56" y="72" font-family="Georgia, serif" font-size="36" fill="#FAFAF9">The ASTRIV Ecosystem</text>
+<rect x="56" y="88" width="52" height="3" fill="#B9975B"/>
+<rect x="56" y="122" width="532" height="98" rx="14" fill="#14141F" stroke="#292524"/>
+<rect x="56" y="122" width="5" height="98" rx="2" fill="#B9975B"/>
+<text x="86" y="164" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FAFAF9">School System</text>
+<text x="86" y="194" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#A8A29E">Montessori and primary school in Islamabad</text>
+<rect x="612" y="122" width="532" height="98" rx="14" fill="#14141F" stroke="#292524"/>
+<rect x="612" y="122" width="5" height="98" rx="2" fill="#B9975B"/>
+<text x="642" y="164" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FAFAF9">Gradentia AI</text>
+<text x="642" y="194" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#A8A29E">Career and learning roadmaps for students</text>
+<rect x="56" y="240" width="532" height="98" rx="14" fill="#14141F" stroke="#292524"/>
+<rect x="56" y="240" width="5" height="98" rx="2" fill="#B9975B"/>
+<text x="86" y="282" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FAFAF9">Vision Forge</text>
+<text x="86" y="312" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#A8A29E">Adaptive learning with parent dashboards</text>
+<rect x="612" y="240" width="532" height="98" rx="14" fill="#14141F" stroke="#292524"/>
+<rect x="612" y="240" width="5" height="98" rx="2" fill="#B9975B"/>
+<text x="642" y="282" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FAFAF9">School Software</text>
+<text x="642" y="312" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#A8A29E">Offline first, double entry fee ledgers</text>
+<rect x="56" y="358" width="532" height="98" rx="14" fill="#14141F" stroke="#292524"/>
+<rect x="56" y="358" width="5" height="98" rx="2" fill="#B9975B"/>
+<text x="86" y="400" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FAFAF9">Knowledge Nexus</text>
+<text x="86" y="430" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#A8A29E">Digital media and automation division</text>
+<rect x="612" y="358" width="532" height="98" rx="14" fill="#14141F" stroke="#292524"/>
+<rect x="612" y="358" width="5" height="98" rx="2" fill="#B9975B"/>
+<text x="642" y="400" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FAFAF9">NextEdge</text>
+<text x="642" y="430" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#A8A29E">Publishing on technology and education</text>
+<rect x="56" y="476" width="532" height="98" rx="14" fill="#14141F" stroke="#292524"/>
+<rect x="56" y="476" width="5" height="98" rx="2" fill="#B9975B"/>
+<text x="86" y="518" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FAFAF9">Community</text>
+<text x="86" y="548" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#A8A29E">Training, internships and certificates</text>
+<rect x="612" y="476" width="532" height="98" rx="14" fill="#14141F" stroke="#292524"/>
+<rect x="612" y="476" width="5" height="98" rx="2" fill="#B9975B"/>
+<text x="642" y="518" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FAFAF9">Agency</text>
+<text x="642" y="548" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#A8A29E">AI, web, cloud, security and consulting</text>
+</svg>
