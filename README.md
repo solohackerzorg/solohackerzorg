@@ -1,26 +1,26 @@
 <div align="center">
 
-<img src="assets/ceo-hero.svg" width="100%" alt="Muhammad Naseer, Founder and Chairperson of ASTRIV. Artificial Intelligence, Cybersecurity, Education Technology." />
+<img src="assets/newspaper-masthead.svg" width="100%" alt="The Daily Bridge. The Man Building the Bridge. Muhammad Naseer, Founder and Chairperson of ASTRIV." />
 
-<br />
-
-[LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) &nbsp;·&nbsp; Islamabad, Pakistan
+**AI · Cybersecurity · Education Technology** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) &nbsp;|&nbsp; Islamabad, Pakistan
 
 </div>
 
-<br />
+---
 
-## Executive Summary
+## Front Page
 
-Muhammad Naseer is the Founder and Chairperson of **ASTRIV**, the Academy of Science, Technology & Research for Innovative Vision, an education and technology ecosystem based in Islamabad.
+**ISLAMABAD.** Muhammad Naseer works in artificial intelligence, cybersecurity and education technology. Most days he is building something, testing something, or writing about the problems he keeps seeing around him.
 
-His work sits at the intersection of artificial intelligence, cybersecurity and education. He builds institutions and products, leads technology teams, and writes publicly on Pakistan's digital economy, freelancing, education and careers.
+His central argument is a simple one. There is a big gap between students and companies. Students finish their studies without knowing what the market actually needs, and companies keep saying they cannot find the right people. Both sides are struggling, and nobody is properly connecting them.
 
-## ASTRIV
+So he built the connection himself.
 
-ASTRIV was founded to close a structural gap in Pakistan: students graduate without knowing what the market needs, while companies report they cannot find the right people. ASTRIV exists to remove that gap and serve as the bridge between students, schools, companies and everything in between.
+## The Bridge
 
-It is a full ecosystem, not a single product:
+**ASTRIV**, the Academy of Science, Technology & Research for Innovative Vision, exists to remove that gap and serve as the bridge between students, schools, companies and everything in between.
+
+It is a full ecosystem, not a single product. Every division is a plank in the bridge:
 
 | Division | Mandate |
 | :--- | :--- |
@@ -33,34 +33,33 @@ It is a full ecosystem, not a single product:
 | **Community and Careers** | Training, internships, community learning and certificate verification |
 | **Agency Practice** | AI and machine learning, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in the UK, USA and Pakistan |
 
-ASTRIV began as a response to classrooms that rewarded memory over meaning. It will always remain a project in continuity and learning: never finished, always building the bridge a little stronger.
+## Editorial
 
-## Leadership and Experience
+ASTRIV began as a response to classrooms that rewarded memory over meaning. Students were trained to repeat answers, not to think. The aim was never to decorate that system with technology. The aim was to help rebuild it, so a generation learns to think freely, create fearlessly and live purposefully.
 
-**Founder and Chairperson, ASTRIV**
-Strategy, product direction and ecosystem leadership across education, AI products, institutional software, media and agency services.
+ASTRIV will always be a project in continuity and learning. It is not finished, and honestly it should never feel finished. We keep learning, we keep fixing, and we keep building the bridge a little stronger.
 
-**Founding Board Member, VoiD Phantoms**
-Cybersecurity organisation focused on CTF challenges, security research and threat analysis.
+*The Editors*
 
-**Government and Semi Government Engagements**
-OSINT and development projects delivered for multiple government and semi government organisations. That work remains confidential.
+## The Record
 
-## Expertise
+**Founder and Chairperson, ASTRIV.** Strategy, product direction and ecosystem leadership across education, AI products, institutional software, media and agency services.
 
-**Artificial Intelligence and Machine Learning**
-Regression, classification, KNN, decision trees, SVM, logistic regression and model evaluation. Python, scikit-learn, NumPy, Pandas and SciPy.
+**Founding Board Member, VoiD Phantoms.** Cybersecurity organisation focused on CTF challenges, security research and threat analysis.
 
-**Data and Analytics**
-Exploratory analysis, SQL analytics, dashboards and business intelligence. Power BI, MySQL, MariaDB and Oracle.
+**Government and Semi Government Engagements.** OSINT and development projects delivered for multiple government and semi government organisations. That work remains confidential.
 
-**Cybersecurity**
-Web application security, penetration testing, vulnerability research, OSINT, digital forensics and CTFs.
+## Technical Section
 
-**Software Engineering**
-Python automation, web applications, system architecture, algorithms and data structures. TypeScript, React, Next.js, Node.js, Linux and Git.
+**Artificial Intelligence and Machine Learning.** Regression, classification, KNN, decision trees, SVM, logistic regression and model evaluation. Python, scikit-learn, NumPy, Pandas and SciPy.
 
-## Writing
+**Data and Analytics.** Exploratory analysis, SQL analytics, dashboards and business intelligence. Power BI, MySQL, MariaDB and Oracle.
+
+**Cybersecurity.** Web application security, penetration testing, vulnerability research, OSINT, digital forensics and CTFs.
+
+**Software Engineering.** Python automation, web applications, system architecture, algorithms and data structures. TypeScript, React, Next.js, Node.js, Linux and Git.
+
+## Opinion
 
 Muhammad writes on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Pakistan's digital economy, freelancing, education, careers and artificial intelligence, examining who gets to earn, learn and build with technology, and who the system leaves behind.
 
@@ -68,14 +67,16 @@ Muhammad writes on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) ab
 
 IBM Data Science Specialization · IBM Machine Learning with Python, Honors · IBM Supervised Machine Learning · DigiSkills Data Analytics and Business Intelligence · HackerRank Advanced SQL · HackerRank Software Engineer
 
-## Current Focus
+## Late Edition
 
-Machine learning, data engineering and AI products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
+Currently exploring machine learning, data engineering and AI products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
 
 <div align="center">
 
-<br />
+---
 
 *Build. Break. Learn. Improve.*
+
+**Bridging Minds, Building Futures.**
 
 </div>
