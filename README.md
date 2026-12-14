@@ -58,11 +58,33 @@ Our **institutional software** serves the schools working behind the scenes. It 
 
 ASTRIV also operates as an agency. Through our **agency practice**, we work on artificial intelligence and machine learning, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in Pakistan, the UK and the USA. The agency keeps ASTRIV close to the market it is preparing students for. We do not study the gap from a distance. We work on both sides of it.
 
+```mermaid
+flowchart TD
+    A["ASTRIV School System<br/>Foundation"] --> B["Vision Forge<br/>Adaptive learning"]
+    B --> C["Gradentia AI<br/>Career direction"]
+    C --> D["Community and Careers<br/>Training and opportunity"]
+    D --> E["Companies<br/>Real work"]
+    F["Institutional Software"] --> A
+    G["Knowledge Nexus and NextEdge"] --> D
+    H["Agency Practice"] --> E
+    H --> C
+```
+
 ASTRIV will always be a project in continuity and learning. It is not finished, and anyone building honestly in education should be suspicious of the word finished. Students change. Technology changes. Markets change. We keep learning, we keep correcting, and we keep making the bridge stronger.
 
 ## 03 · I build, I secure, I question
 
 My work moves between artificial intelligence, data, software engineering and cybersecurity because those fields now decide who gets power, who gets opportunity and who gets exposed.
+
+```mermaid
+flowchart LR
+    A["Artificial Intelligence<br/>Models and data"] --> D["Muhammad Naseer"]
+    B["Software Engineering<br/>Products and systems"] --> D
+    C["Cybersecurity<br/>Security and OSINT"] --> D
+    D --> E["Build"]
+    D --> F["Secure"]
+    D --> G["Question"]
+```
 
 In machine learning and data, I work with Python, scikit-learn, Pandas, NumPy and SciPy across regression, classification, KNN, decision trees, support vector machines, logistic regression and model evaluation. I work with SQL, Power BI, MySQL, MariaDB and Oracle to clean data, analyse it properly and turn it into decisions instead of decoration. A model that cannot be explained, evaluated or trusted is not intelligence. It is theatre with mathematics.
 
@@ -85,6 +107,15 @@ IBM Data Science Specialization. IBM Machine Learning with Python, with Honors. 
 ## 06 · What I am building now
 
 I am focused on machine learning, data engineering and AI products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
+
+```mermaid
+flowchart LR
+    A["Learn"] --> B["Build"]
+    B --> C["Break"]
+    C --> D["Understand"]
+    D --> E["Improve"]
+    E --> A
+```
 
 > The mission is not complicated. Remove the gap. Build the bridge. Prepare students for the world as it is, then give them the ability to change it.
 
