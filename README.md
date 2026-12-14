@@ -75,7 +75,7 @@ My role is not to decorate a broken system with technology. It is to rebuild the
 
 My work moves between building systems and questioning them. At Turing, I evaluate AI model outputs and Android ecosystem AI experiences, checking whether the reasoning holds, the facts survive verification, and a confident answer is actually a correct one. That discipline matters beyond one job. It is the same standard I bring to ASTRIV, where I lead the team and ecosystem while lecturing and mentoring students who are trying to enter technology without connections, shortcuts or permission from gatekeepers.
 
-Security keeps the other side of my thinking honest. Through VoiD Phantoms, HackerOne testing and confidential OSINT and development work, I have learned how systems fail when someone patient starts pulling at the edges. An earlier internship with HackerRank sharpened the analytical side, where problem solving, data and software engineering had to work together instead of sitting in separate subjects.
+Security keeps the other side of my thinking honest. Through VoiD Phantoms, HackerOne testing, and OSINT and development work with multiple government and semi government organisations, I have learned how systems fail when someone patient starts pulling at the edges. An earlier internship with HackerRank sharpened the analytical side, where problem solving, data and software engineering had to work together instead of sitting in separate subjects.
 
 I studied computer science at Virtual University of Pakistan after intermediate education at Punjab Group of Colleges. The degree gave me structure in programming, data structures, databases, mathematics and software engineering. The real education came from applying that structure to schools, students, companies and the uncomfortable gap between what Pakistan teaches and what its market rewards.
 
@@ -93,7 +93,7 @@ In software, I build with Python, TypeScript, JavaScript, React, Next.js and Nod
 
 The fundamentals underneath this work are problem solving, algorithms, data structures and clean implementation across Python, C++, SQL and JavaScript. My public [HackerRank profile](https://www.hackerrank.com/profile/realnaseerkhan) carries the record of that practice, but the point was never collecting badges. It was building the reflex to break a hard problem into parts small enough to solve honestly.
 
-In cybersecurity, my focus includes web application security, penetration testing, vulnerability research, OSINT, digital forensics and capture the flag challenges. I am a founding board member of **VoiD Phantoms**, a cybersecurity organisation focused on CTFs, security research and threat analysis. I have also worked with multiple government and semi government organisations on OSINT and development projects. That work remains confidential, and it stays that way.
+In cybersecurity, my focus includes web application security, penetration testing, vulnerability research, OSINT, digital forensics and capture the flag challenges. I am a founding board member of **VoiD Phantoms**, a cybersecurity organisation focused on CTFs, security research and threat analysis. I have also worked with multiple government and semi government organisations on OSINT and development projects.
 
 ## 05 · I write what others soften
 
