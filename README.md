@@ -19,3 +19,28 @@
 <img src="assets/live-now.svg" width="100%" alt="Currently exploring machine learning, data engineering, AI products for education, web security, OSINT, cryptography, reverse engineering and binary exploitation. Build, break, learn, improve." />
 
 </div>
+
+<div align="center">
+
+<img src="assets/matrix.svg" width="100%" alt="Matrix rain: ASTRIV, continuity and learning" />
+
+<br />
+<br />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=solohackerzorg&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=030712&title_color=4ade80&icon_color=22c55e&text_color=bbf7d0" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=solohackerzorg&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=030712&title_color=4ade80&text_color=bbf7d0" alt="Top languages" />
+
+<br />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=solohackerzorg&theme=chartreuse-dark&hide_border=true&background=030712&stroke=166534&ring=22c55e&fire=4ade80&currStreakLabel=bbf7d0" alt="GitHub streak" />
+
+<br />
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=solohackerzorg&bg_color=030712&color=4ade80&line=22c55e&point=bbf7d0&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=solohackerzorg&label=profile+views&color=052e16&style=for-the-badge" alt="Profile views" />
+
+</div>
