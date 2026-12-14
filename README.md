@@ -21,11 +21,20 @@ I also write about Pakistan's digital economy, freelancing and education, becaus
 
 ## What I'm building
 
-> ### [ASTRIV](https://astriv.co) — Academy of Science, Technology & Research for Innovative Vision
+> ### ASTRIV — Academy of Science, Technology & Research for Innovative Vision
 >
-> A full education and technology ecosystem, not a single product. Its nodes include the **ASTRIV School System** in Islamabad, **Gradentia AI** for cognitive career guidance and learning roadmaps, an **offline-first school management suite** with double-entry fee ledgers and print-ready academic pipelines, and the **Knowledge Nexus** digital media and automation division. Around that core sits an agency practice covering AI/ML development, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in the UK, USA and Pakistan.
+> A full education and technology ecosystem based in Islamabad, not a single product and not just an LMS. ASTRIV brings together a physical school, AI products, institutional software, publishing, community learning and an agency practice under one roof, so that education, technology and enterprise reinforce each other instead of sitting in separate silos.
 >
-> *Bridging Minds, Building Futures.* · [Open core on GitHub](https://github.com/solohackerzorg/astriv)
+> - **ASTRIV School System** — an AI-integrated Montessori and primary school in Islamabad built on project-based learning, with reading, STEAM and coding woven into the curriculum alongside character and leadership development.
+> - **Gradentia AI** — a human-potential intelligence platform, currently in early access, that profiles students and builds personalised career and learning roadmaps for students, parents and schools.
+> - **Vision Forge** — an adaptive learning platform with skill trees and parent dashboards for enrolled learners.
+> - **Institutional software** — an offline-first school management suite with double-entry fee ledgers, automated date sheets and print-ready academic documents, designed for institutions that cannot rely on constant connectivity.
+> - **Knowledge Nexus** — the digital media and automation division, producing educational content and automation workflows.
+> - **NextEdge** — ASTRIV's publishing arm, covering technology, education and ideas.
+> - **Community and careers** — training, internships, community learning and certificate verification.
+> - **Agency practice** — client services across AI/ML development, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in the UK, USA and Pakistan.
+>
+> *Bridging Minds, Building Futures.*
 
 ---
 
@@ -63,7 +72,7 @@ I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about **Pa
 
 ## Background
 
-- **Founder & Chairperson, ASTRIV** — Education and technology ecosystem spanning a school system, AI career guidance, institutional software, media and automation, and agency services in AI, web, cloud, cybersecurity, marketing and consulting.
+- **Founder & Chairperson, ASTRIV** — Education and technology ecosystem spanning an AI-integrated school system, Gradentia AI, Vision Forge, institutional software, media and automation, NextEdge publishing, community learning, and agency services in AI, web, cloud, cybersecurity, marketing, consulting and business registration.
 - **Founding Board Member, VoiD Phantoms** — Cybersecurity organisation working on CTF challenges, security research and threat analysis.
 - **Certifications** — IBM Data Science Specialization · IBM Machine Learning with Python (Honors) · IBM Supervised Machine Learning · DigiSkills Data Analytics & Business Intelligence · HackerRank Advanced SQL · HackerRank Software Engineer
 
