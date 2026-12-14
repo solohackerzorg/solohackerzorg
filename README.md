@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/newspaper-masthead.svg" width="100%" alt="The Daily Bridge. The Man Building the Bridge. Muhammad Naseer, Founder and Chairperson of ASTRIV." />
+<img src="assets/newspaper-masthead.svg" width="100%" alt="Muhammad Naseer. The Man Building the Bridge. Muhammad Naseer, Founder and Chairperson of ASTRIV." />
 
 **Vol. I · Islamabad Edition** &nbsp;|&nbsp; **AI · Cybersecurity · Education Technology** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer)
 
@@ -93,7 +93,7 @@ If you are a student trying to cross, a school trying to build, or a company loo
 
 **Bridging Minds, Building Futures.**
 
-*The Daily Bridge is published from Islamabad by Muhammad Naseer, Founder and Chairperson of ASTRIV.*
+*Published from Islamabad by Muhammad Naseer, Founder and Chairperson of ASTRIV.*
 
 <img src="assets/signature.svg" width="520" alt="Signed by the owner, Muhammad Naseer, Founder and Chairperson of ASTRIV" />
 
