@@ -1,108 +1,81 @@
 <div align="center">
 
-<img src="assets/premium-hero.svg" width="100%" alt="Muhammad Naseer. AI, Cybersecurity, Education Technology. Founder of ASTRIV." />
+<img src="assets/ceo-hero.svg" width="100%" alt="Muhammad Naseer, Founder and Chairperson of ASTRIV. Artificial Intelligence, Cybersecurity, Education Technology." />
 
 <br />
 
-<a href="https://www.linkedin.com/in/realmuhammadnaseer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Islamabad-Pakistan-14532D?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Islamabad, Pakistan" />
-<img src="https://img.shields.io/badge/Founder-ASTRIV-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" alt="Founder of ASTRIV" />
+[LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) &nbsp;·&nbsp; Islamabad, Pakistan
 
 </div>
 
 <br />
 
-Hi, I am Muhammad Naseer from Islamabad. I work in AI, cybersecurity and education technology. Most days I am building something, testing something, or writing about the problems I keep seeing around me.
+## Executive Summary
 
-On [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) I write about Pakistan's digital economy, freelancing, education and careers. The recurring question is a simple one: who actually gets to earn, learn and build with technology here, and who gets left behind by the system around it?
+Muhammad Naseer is the Founder and Chairperson of **ASTRIV**, the Academy of Science, Technology & Research for Innovative Vision, an education and technology ecosystem based in Islamabad.
+
+His work sits at the intersection of artificial intelligence, cybersecurity and education. He builds institutions and products, leads technology teams, and writes publicly on Pakistan's digital economy, freelancing, education and careers.
 
 ## ASTRIV
 
-I founded **ASTRIV**, the Academy of Science, Technology & Research for Innovative Vision.
+ASTRIV was founded to close a structural gap in Pakistan: students graduate without knowing what the market needs, while companies report they cannot find the right people. ASTRIV exists to remove that gap and serve as the bridge between students, schools, companies and everything in between.
 
-The main goal behind ASTRIV is simple. There is a big gap between students and companies. Students finish their studies without knowing what the market actually needs, and companies keep saying they cannot find the right people. Both sides are struggling, and nobody is properly connecting them.
+It is a full ecosystem, not a single product:
 
-**ASTRIV exists to remove that gap.** We want to be the bridge between students, schools, companies and everything in between.
-
-That is why ASTRIV is not one product. It is a full ecosystem:
-
-<img src="assets/premium-ecosystem.svg" width="100%" alt="The ASTRIV ecosystem: School System, Gradentia AI, Vision Forge, school software, Knowledge Nexus, NextEdge, community and agency" />
-
-<br />
-
-I started ASTRIV because I was tired of classrooms where memory matters more than meaning. Students were trained to repeat answers, not to think. I did not want to just add technology on top of that system. I wanted to help rebuild it, so a generation learns to think freely, create fearlessly and live purposefully.
-
-ASTRIV will always be a project in continuity and learning. It is not finished, and honestly it should never feel finished. We keep learning, we keep fixing, and we keep building the bridge a little stronger.
-
-<div align="center">
-
-**Bridging Minds, Building Futures.**
-
-</div>
-
-## What I work on
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,linux,git,mysql,postgres&perline=10" alt="Python, JavaScript, TypeScript, React, Next.js, Node.js, Linux, Git, MySQL, PostgreSQL" />
-
-<br />
-<br />
-
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" />
-<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-
-</div>
-
-<br />
-
-| Area | Focus |
+| Division | Mandate |
 | :--- | :--- |
-| **AI and machine learning** | Regression, classification, KNN, decision trees, SVM, logistic regression, model evaluation |
-| **Data and analytics** | Data cleaning, exploratory analysis, SQL analytics, dashboards, business intelligence |
-| **Cybersecurity** | Web application security, penetration testing, vulnerability research, OSINT, digital forensics, CTFs |
-| **Software engineering** | Python automation, web applications, system architecture, algorithms and data structures |
+| **ASTRIV School System** | Montessori and primary education in Islamabad, built on project based learning, reading, STEAM, coding, character and leadership |
+| **Gradentia AI** | Career guidance and learning roadmaps for students, parents and schools, currently in early access |
+| **Vision Forge** | Adaptive learning platform with skill trees and parent dashboards |
+| **Institutional Software** | Offline first school management, double entry fee ledgers, date sheets and print ready academic documents |
+| **Knowledge Nexus** | Digital media and automation |
+| **NextEdge** | Publishing on technology, education and ideas |
+| **Community and Careers** | Training, internships, community learning and certificate verification |
+| **Agency Practice** | AI and machine learning, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in the UK, USA and Pakistan |
 
-## Background
+ASTRIV began as a response to classrooms that rewarded memory over meaning. It will always remain a project in continuity and learning: never finished, always building the bridge a little stronger.
 
-- **Founder and Chairperson, ASTRIV.** Building the bridge between students, schools and companies.
-- **Founding board member, VoiD Phantoms.** CTF challenges, security research and threat analysis.
-- **Government and semi government work.** I have worked with multiple government and semi government organisations on OSINT and development projects. That work stays confidential, so the details stay with the organisations involved.
-- **Certifications.** IBM Data Science, IBM Machine Learning with Python with Honors, IBM Supervised Machine Learning, DigiSkills Data Analytics and Business Intelligence, HackerRank Advanced SQL, HackerRank Software Engineer.
+## Leadership and Experience
 
-## Currently
+**Founder and Chairperson, ASTRIV**
+Strategy, product direction and ecosystem leadership across education, AI products, institutional software, media and agency services.
 
-Exploring machine learning, data engineering and AI products for education. On the security side: web security, OSINT, cryptography, reverse engineering and binary exploitation.
+**Founding Board Member, VoiD Phantoms**
+Cybersecurity organisation focused on CTF challenges, security research and threat analysis.
+
+**Government and Semi Government Engagements**
+OSINT and development projects delivered for multiple government and semi government organisations. That work remains confidential.
+
+## Expertise
+
+**Artificial Intelligence and Machine Learning**
+Regression, classification, KNN, decision trees, SVM, logistic regression and model evaluation. Python, scikit-learn, NumPy, Pandas and SciPy.
+
+**Data and Analytics**
+Exploratory analysis, SQL analytics, dashboards and business intelligence. Power BI, MySQL, MariaDB and Oracle.
+
+**Cybersecurity**
+Web application security, penetration testing, vulnerability research, OSINT, digital forensics and CTFs.
+
+**Software Engineering**
+Python automation, web applications, system architecture, algorithms and data structures. TypeScript, React, Next.js, Node.js, Linux and Git.
+
+## Writing
+
+Muhammad writes on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Pakistan's digital economy, freelancing, education, careers and artificial intelligence, examining who gets to earn, learn and build with technology, and who the system leaves behind.
+
+## Credentials
+
+IBM Data Science Specialization · IBM Machine Learning with Python, Honors · IBM Supervised Machine Learning · DigiSkills Data Analytics and Business Intelligence · HackerRank Advanced SQL · HackerRank Software Engineer
+
+## Current Focus
+
+Machine learning, data engineering and AI products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
 
 <div align="center">
 
 <br />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=solohackerzorg&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=solohackerzorg&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<br />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=solohackerzorg&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<br />
-<br />
-
-<img src="https://raw.githubusercontent.com/solohackerzorg/solohackerzorg/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake eating the contribution graph" />
-
-<br />
-<br />
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
-
-<br />
-
-**Build. Break. Learn. Improve.**
-
-Open to conversations on AI, cybersecurity and education technology.
+*Build. Break. Learn. Improve.*
 
 </div>

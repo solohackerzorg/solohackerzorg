@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B1F3A"/><stop offset="1" stop-color="#102A4C"/></linearGradient></defs>
+<rect width="1200" height="380" fill="url(#bg)"/>
+<rect x="0" y="0" width="1200" height="6" fill="#C9A227"/>
+<text x="80" y="92" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="6" fill="#C9A227">FOUNDER &amp; CHAIRPERSON · ASTRIV</text>
+<text x="78" y="176" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#FFFFFF">Muhammad Naseer</text>
+<rect x="80" y="208" width="72" height="3" fill="#C9A227"/>
+<text x="80" y="262" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#D7E3F4">Artificial Intelligence · Cybersecurity · Education Technology</text>
+<text x="80" y="312" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#E8D9A8">Bridging minds, building futures. Islamabad, Pakistan.</text>
+</svg>
