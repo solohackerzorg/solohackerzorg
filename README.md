@@ -32,16 +32,7 @@ The main goal behind ASTRIV is simple. There is a big gap between students and c
 
 That is why ASTRIV is not one product. It is a full ecosystem:
 
-| Arm | What it does |
-| :--- | :--- |
-| **ASTRIV School System** | Our school in Islamabad for Montessori and primary classes, built on project based learning, reading, STEAM, coding, character and leadership |
-| **Gradentia AI** | Helps students understand themselves better and plan their career and learning path. In early access right now |
-| **Vision Forge** | Adaptive learning platform for enrolled students, with skill trees and dashboards for parents |
-| **School management software** | Offline first, because many institutions here cannot depend on internet all day. Fees with double entry ledgers, date sheets and print ready documents |
-| **Knowledge Nexus** | Our digital media and automation division |
-| **NextEdge** | Where we publish writing on technology, education and ideas |
-| **Community and careers** | Training, internships, community learning and certificate verification |
-| **Agency practice** | Client work in AI and machine learning, websites, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting, and business registration in the UK, USA and Pakistan |
+<img src="assets/ecosystem.svg" width="100%" alt="The ASTRIV ecosystem: School System, Gradentia AI, Vision Forge, school software, Knowledge Nexus, NextEdge, community and agency" />
 
 I started ASTRIV because I was tired of classrooms where memory matters more than meaning. Students were trained to repeat answers, not to think. I did not want to just add technology on top of that system. I wanted to help rebuild it.
 
@@ -75,12 +66,7 @@ ASTRIV will always be a project in continuity and learning. It is not finished, 
 
 <br />
 
-| Area | Focus |
-| :--- | :--- |
-| **AI and machine learning** | Regression, classification, KNN, decision trees, SVM, logistic regression, model evaluation |
-| **Data** | Cleaning, exploratory analysis, SQL analytics, dashboards, business intelligence |
-| **Cybersecurity** | Web application security, penetration testing, vulnerability research, OSINT, digital forensics, CTFs |
-| **Software** | Python automation, web applications, system architecture, algorithms and data structures |
+<img src="assets/focus.svg" width="100%" alt="What I work on: AI and machine learning, data, cybersecurity and software" />
 
 ## Background
 
