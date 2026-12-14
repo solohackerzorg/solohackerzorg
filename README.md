@@ -21,11 +21,11 @@ I also write about Pakistan's digital economy, freelancing and education, becaus
 
 ## What I'm building
 
-> ### [ASTRIV](https://github.com/solohackerzorg/astriv)
+> ### [ASTRIV](https://astriv.co) — Academy of Science, Technology & Research for Innovative Vision
 >
-> An educational management and workflow ecosystem for campus administration, fee tracking and student operations, with LLM-assisted pipelines for administrative records, student analytics and curriculum planning.
+> A full education and technology ecosystem, not a single product. Its nodes include the **ASTRIV School System** in Islamabad, **Gradentia AI** for cognitive career guidance and learning roadmaps, an **offline-first school management suite** with double-entry fee ledgers and print-ready academic pipelines, and the **Knowledge Nexus** digital media and automation division. Around that core sits an agency practice covering AI/ML development, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in the UK, USA and Pakistan.
 >
-> *Bridging Minds, Building Futures.*
+> *Bridging Minds, Building Futures.* · [Open core on GitHub](https://github.com/solohackerzorg/astriv)
 
 ---
 
@@ -63,7 +63,7 @@ I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about **Pa
 
 ## Background
 
-- **Founder & Chairperson, ASTRIV** — Technology and education initiative combining education, research, AI and practical computing.
+- **Founder & Chairperson, ASTRIV** — Education and technology ecosystem spanning a school system, AI career guidance, institutional software, media and automation, and agency services in AI, web, cloud, cybersecurity, marketing and consulting.
 - **Founding Board Member, VoiD Phantoms** — Cybersecurity organisation working on CTF challenges, security research and threat analysis.
 - **Certifications** — IBM Data Science Specialization · IBM Machine Learning with Python (Honors) · IBM Supervised Machine Learning · DigiSkills Data Analytics & Business Intelligence · HackerRank Advanced SQL · HackerRank Software Engineer
 
