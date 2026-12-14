@@ -33,7 +33,7 @@ That gap is not an accident. It is what happens when education rewards memory ov
 
 <div align="center">
 
-<img src="assets/diagram-astriv-bridge-clean.svg" width="100%" alt="Animated ASTRIV bridge diagram: students and schools connect through ASTRIV to companies, careers and opportunity" />
+<img src="assets/bridge-final.svg" width="100%" alt="Animated ASTRIV bridge diagram: students and schools connect through ASTRIV to companies, careers and opportunity" />
 
 </div>
 
@@ -45,7 +45,7 @@ The main goal has always been clear: **remove the gap between students and compa
 
 <div align="center">
 
-<img src="assets/diagram-ecosystem-clean.svg" width="100%" alt="Animated ASTRIV ecosystem diagram with eight connected arms" />
+<img src="assets/ecosystem-final.svg" width="100%" alt="Animated ASTRIV ecosystem diagram with eight connected arms" />
 
 </div>
 
@@ -73,7 +73,7 @@ My role is not to decorate a broken system with technology. My role is to rebuil
 
 <div align="center">
 
-<img src="assets/diagram-pillars.svg" width="100%" alt="Animated diagram of artificial intelligence, software engineering and cybersecurity passing through Muhammad Naseer" />
+<img src="assets/pillars-final.svg" width="100%" alt="Animated diagram of artificial intelligence, software engineering and cybersecurity passing through Muhammad Naseer" />
 
 </div>
 
@@ -99,7 +99,7 @@ I am focused on machine learning, data engineering and AI products for education
 
 <div align="center">
 
-<img src="assets/diagram-operating-loop-clean.svg" width="100%" alt="Animated operating loop: Learn, Build, Break, Understand, Improve" />
+<img src="assets/loop-final.svg" width="100%" alt="Animated operating loop: Learn, Build, Break, Understand, Improve" />
 
 </div>
 
