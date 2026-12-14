@@ -33,7 +33,7 @@ That gap is not an accident. It is what happens when education rewards memory ov
 
 <div align="center">
 
-<img src="assets/diagram-bridge.svg" width="100%" alt="Animated ASTRIV bridge diagram: students and schools connect through ASTRIV to companies, careers and opportunity" />
+<img src="assets/diagram-astriv-bridge-clean.svg" width="100%" alt="Animated ASTRIV bridge diagram: students and schools connect through ASTRIV to companies, careers and opportunity" />
 
 </div>
 
