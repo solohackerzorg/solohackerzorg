@@ -1,50 +1,66 @@
 # Muhammad Naseer
 
 **Founder and Chairperson, ASTRIV**  
-Artificial intelligence, cybersecurity and education technology  
+Artificial intelligence · Cybersecurity · Education technology  
 Islamabad, Pakistan · [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer)
 
 ---
 
-I build at the point where education meets technology. My work is about one problem I could not ignore: Pakistan produces students who are trained to pass examinations, then sends them into a market that asks for skills nobody taught them. Companies say they cannot find the right people. Students say there are no opportunities. Both are telling the truth, because the bridge between them was never properly built.
+## Pakistan does not have a talent problem. It has a bridge problem.
 
-That is why I founded ASTRIV.
+Every year, thousands of students walk out of classrooms carrying degrees, grades and memorised answers, then collide with a market that asks for judgement, skills and proof of work. On the other side, companies complain that they cannot find capable people, while the same capable people are sitting at home sending applications into silence.
 
-## ASTRIV
+That gap is not an accident. It is what happens when education rewards memory over meaning, when careers are chosen by family pressure instead of evidence, when internships exploit instead of train, and when institutions measure success by examination results rather than by what a young person can actually build, solve or lead.
 
-ASTRIV, the Academy of Science, Technology & Research for Innovative Vision, is an education and technology ecosystem. It is not one application, one school or one service. It is a connected attempt to close the distance between learning and earning, between students and companies, and between the people building Pakistan's future and the institutions that are supposed to prepare them for it.
+I founded **ASTRIV** to attack that gap directly.
 
-The work begins in the classroom. **ASTRIV School System** is a Montessori and primary school in Islamabad built around reading, project based learning, STEAM, coding, character and leadership. The belief is simple: children should learn how to think before they are trained only to repeat.
+## ASTRIV is the bridge
 
-From there, the ecosystem follows the student. **Gradentia AI**, currently in early access, helps students, parents and schools understand strengths, explore careers and build practical learning roadmaps. **Vision Forge** supports adaptive learning through skill trees and parent visibility, while our institutional software helps schools manage records, fees, date sheets and academic documents, including in places where connectivity cannot be taken for granted.
+ASTRIV, the Academy of Science, Technology & Research for Innovative Vision, is a full education and technology ecosystem based in Islamabad. It is not a single application. It is not a school with a software subscription attached. It is an attempt to connect the whole journey, from a child's first classroom to a student's career decision, from a school's daily operations to a company's search for people who can do real work.
 
-ASTRIV also speaks, publishes and serves. **Knowledge Nexus** covers digital media and automation. **NextEdge** is our publishing arm for technology, education and ideas. Our community and careers work supports training, internships, community learning and certificate verification. Through our agency practice, we work with organisations on artificial intelligence, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in Pakistan, the UK and the USA.
+The main goal has always been clear: **remove the gap between students and companies, and become the bridge between everything that should already be connected.** Students and schools. Schools and technology. Talent and opportunity. Learning and earning. Pakistan's young people and the future they are repeatedly promised but rarely prepared for.
 
-I did not build ASTRIV because the existing system needed decoration. I built it because too many classrooms reward memory over meaning and grades over growth. ASTRIV will always be a project in continuity and learning. It is not finished, and it should never pretend to be. We learn, we correct ourselves, and we make the bridge stronger.
+**ASTRIV School System** is where the foundation is built. It is a Montessori and primary school in Islamabad centred on reading, project based learning, STEAM, coding, character and leadership. We do not want children trained only to repeat the correct answer. We want them to ask better questions, understand what they are reading, build with their hands, speak with confidence and grow into people who can think for themselves.
 
-## My work
+**Gradentia AI** follows the student when the questions become harder. Currently in early access, it is being built to help students, parents and schools understand strengths, explore suitable careers and turn confusion into a practical learning roadmap. Too many students choose a field because someone else chose it first. Gradentia exists because a career decision should be based on evidence, ability and direction, not fear, fashion or family pressure.
 
-My technical background sits across artificial intelligence, data, software and security. I work with Python, scikit-learn, Pandas, NumPy and SciPy on machine learning problems involving regression, classification, KNN, decision trees, support vector machines, logistic regression and model evaluation. I also work with SQL, Power BI, MySQL, MariaDB and Oracle to turn raw data into analysis people can actually use.
+**Vision Forge** supports the learning itself through adaptive pathways, skill trees and parent visibility. It is built around a simple truth that traditional classrooms often ignore: students do not all learn at the same speed, in the same order, or for the same reason. Progress should be visible, personal and connected to mastery, not reduced to one number at the end of term.
 
-On the software side, I build with Python, TypeScript, JavaScript, React, Next.js and Node.js, and I care about the foundations underneath the interface: architecture, algorithms, data structures, Linux and clean version control with Git.
+Our **institutional software** serves the schools working behind the scenes. It supports offline first school management, double entry fee ledgers, automated date sheets and print ready academic documents. This matters because a school cannot deliver modern education while its own records, fees and examinations are trapped in fragile manual systems. Technology should remove administrative chaos, not create another dashboard nobody trusts.
 
-Security is the other half of my thinking. My interests include web application security, penetration testing, vulnerability research, OSINT, digital forensics and capture the flag challenges. I am a founding board member of **VoiD Phantoms**, a cybersecurity organisation focused on CTFs, security research and threat analysis. I have also worked with multiple government and semi government organisations on OSINT and development projects. That work remains confidential.
+**Knowledge Nexus** is ASTRIV's digital media and automation division, built to help ideas travel and organisations communicate with force. **NextEdge** is our publishing arm for technology, education and ideas, because building institutions is not enough if the public conversation remains shallow. Our community and careers work supports training, internships, community learning and certificate verification, connecting people to the next step instead of leaving them with a certificate and no direction.
 
-## Writing
+ASTRIV also operates as an agency. Through our **agency practice**, we work on artificial intelligence and machine learning, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration in Pakistan, the UK and the USA. The agency keeps ASTRIV close to the market it is preparing students for. We do not study the gap from a distance. We work on both sides of it.
 
-I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Pakistan's digital economy, freelancing, education, careers and artificial intelligence. I am interested in who gets to earn, learn and build with technology in this country, and who is quietly left outside the system while everyone celebrates progress.
+ASTRIV will always be a project in continuity and learning. It is not finished, and anyone building honestly in education should be suspicious of the word finished. Students change. Technology changes. Markets change. We keep learning, we keep correcting, and we keep making the bridge stronger.
 
-My writing is direct because the problems are direct. Unpaid internships are not opportunity. A degree without direction is not preparation. A digital economy that young people cannot properly enter is not inclusion.
+## I build, I secure, I question
+
+My work moves between artificial intelligence, data, software engineering and cybersecurity because those fields now decide who gets power, who gets opportunity and who gets exposed.
+
+In machine learning and data, I work with Python, scikit-learn, Pandas, NumPy and SciPy across regression, classification, KNN, decision trees, support vector machines, logistic regression and model evaluation. I work with SQL, Power BI, MySQL, MariaDB and Oracle to clean data, analyse it properly and turn it into decisions instead of decoration. A model that cannot be explained, evaluated or trusted is not intelligence. It is theatre with mathematics.
+
+In software, I build with Python, TypeScript, JavaScript, React, Next.js and Node.js. I care about architecture, algorithms, data structures, Linux and disciplined version control with Git because beautiful interfaces collapse quickly when the system underneath is weak. Anyone can launch a product. Fewer people can build one that survives real users, real data and real pressure.
+
+In cybersecurity, my focus includes web application security, penetration testing, vulnerability research, OSINT, digital forensics and capture the flag challenges. I am a founding board member of **VoiD Phantoms**, a cybersecurity organisation focused on CTFs, security research and threat analysis. I have also worked with multiple government and semi government organisations on OSINT and development projects. That work remains confidential, and it stays that way.
+
+## I write what others soften
+
+On [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer), I write about Pakistan's digital economy, freelancing, education, careers and artificial intelligence. I write about who actually gets to earn, learn and build with technology in this country, and who is left outside while institutions celebrate progress in press releases.
+
+Unpaid internships are not opportunity when they only train young people to accept exploitation. A degree without direction is not preparation. A digital economy that freelancers cannot enter, trust or get paid through properly is not inclusion. Education that produces repeaters instead of thinkers is not nation building, no matter how impressive the ceremony looks.
+
+I am not interested in polite confusion. I am interested in honest numbers, fair access and systems that work for the people they claim to serve.
 
 ## Credentials
 
 IBM Data Science Specialization. IBM Machine Learning with Python, with Honors. IBM Supervised Machine Learning. DigiSkills Data Analytics and Business Intelligence. HackerRank Advanced SQL and Software Engineer certifications.
 
-## Now
+## What I am building now
 
 I am focused on machine learning, data engineering and AI products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
 
-The goal has not changed. Remove the gap. Build the bridge. Keep learning while we do it.
+The mission is not complicated. Remove the gap. Build the bridge. Prepare students for the world as it is, then give them the ability to change it.
 
 ---
 
