@@ -44,3 +44,15 @@
 <img src="https://komarev.com/ghpvc/?username=solohackerzorg&label=profile+views&color=052e16&style=for-the-badge" alt="Profile views" />
 
 </div>
+
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/solohackerzorg/solohackerzorg/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake eating the contribution graph" />
+
+<br />
+<br />
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
+
+</div>
