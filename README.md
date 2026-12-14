@@ -1,37 +1,45 @@
 <div align="center">
 
-# Muhammad Naseer
+<img src="assets/banner.svg" alt="Muhammad Naseer — AI, Cybersecurity, Education Technology" width="100%" />
 
-**AI · Cybersecurity · Education Technology**
+<br />
 
-Islamabad, Pakistan
-
-[LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) · [Website](https://solohackerzorg.github.io/)
+<a href="https://www.linkedin.com/in/realmuhammadnaseer">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<img src="https://img.shields.io/badge/Islamabad-Pakistan-14532D?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Islamabad, Pakistan" />
 
 </div>
 
+<br />
+
+I build at the intersection of **artificial intelligence, cybersecurity and education**. Most of my work is practical: tools that automate repetitive work, systems that help institutions run better, and security research that starts from how things actually break.
+
+I also write about Pakistan's digital economy, freelancing and education, because technology only matters if the people expected to use it can actually earn, learn and build with it.
+
 ---
-
-I build at the intersection of artificial intelligence, cybersecurity and education. Most of my work is practical: tools that automate repetitive work, systems that help institutions run better, and security research that starts from how things actually break.
-
-I also write on Pakistan's digital economy, freelancing and education, because the technology only matters if the people expected to use it can actually earn, learn and build with it.
 
 ## What I'm building
 
-**[ASTRIV](https://github.com/solohackerzorg/astriv)** — An educational management and workflow ecosystem for campus administration, fee tracking and student operations, with LLM-assisted pipelines for administrative records, student analytics and curriculum planning.
+> ### [ASTRIV](https://github.com/solohackerzorg/astriv)
+>
+> An educational management and workflow ecosystem for campus administration, fee tracking and student operations, with LLM-assisted pipelines for administrative records, student analytics and curriculum planning.
+>
+> *Bridging Minds, Building Futures.*
 
-**[solohackerzorg.github.io](https://github.com/solohackerzorg/solohackerzorg.github.io)** — My personal site on the web.
+---
 
 ## Where I work
 
-| Area | Focus |
-| --- | --- |
-| AI & machine learning | Regression, classification, KNN, decision trees, SVM, logistic regression, model evaluation |
-| Data & analytics | Data cleaning, exploratory analysis, SQL analytics, dashboards, business intelligence |
-| Cybersecurity | Web application security, penetration testing, vulnerability research, OSINT, digital forensics, CTFs |
-| Software engineering | System architecture, Python automation, web applications, algorithms and data structures |
+| | Area | Focus |
+| :--- | :--- | :--- |
+| 🤖 | **AI & machine learning** | Regression, classification, KNN, decision trees, SVM, logistic regression, model evaluation |
+| 📊 | **Data & analytics** | Data cleaning, exploratory analysis, SQL analytics, dashboards, business intelligence |
+| 🔐 | **Cybersecurity** | Web application security, penetration testing, vulnerability research, OSINT, digital forensics, CTFs |
+| 💻 | **Software engineering** | System architecture, Python automation, web applications, algorithms and data structures |
 
-<p>
+<div align="center">
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -40,30 +48,37 @@ I also write on Pakistan's digital economy, freelancing and education, because t
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-</p>
 
 `NumPy` · `Pandas` · `SciPy` · `scikit-learn` · `Power BI` · `MySQL` · `MariaDB` · `Oracle` · `Git`
 
+</div>
+
+---
+
 ## Writing
 
-I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Pakistan's digital economy, freelancing, education, careers and artificial intelligence. The recurring questions are simple ones: who actually gets to earn from technology here, who gets left behind by the system around it, and what would have to change for students, freelancers and builders to have a fair shot.
+I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about **Pakistan's digital economy, freelancing, education, careers and artificial intelligence**. The recurring questions are simple ones: who actually gets to earn from technology here, who gets left behind by the system around it, and what would have to change for students, freelancers and builders to have a fair shot.
+
+---
 
 ## Background
 
-- **Founder & Chairperson, ASTRIV** — Technology and education initiative combining education, research, AI and practical computing. *Bridging Minds, Building Futures.*
+- **Founder & Chairperson, ASTRIV** — Technology and education initiative combining education, research, AI and practical computing.
 - **Founding Board Member, VoiD Phantoms** — Cybersecurity organisation working on CTF challenges, security research and threat analysis.
-- **Certifications** — IBM Data Science Specialization, IBM Machine Learning with Python (Honors), IBM Supervised Machine Learning, DigiSkills Data Analytics & Business Intelligence, HackerRank Advanced SQL and Software Engineer.
+- **Certifications** — IBM Data Science Specialization · IBM Machine Learning with Python (Honors) · IBM Supervised Machine Learning · DigiSkills Data Analytics & Business Intelligence · HackerRank Advanced SQL · HackerRank Software Engineer
+
+---
 
 ## Currently
 
 Exploring machine learning, data engineering and AI-powered products for education, alongside security research in web security, OSINT, cryptography, reverse engineering and binary exploitation.
 
----
+<br />
 
 <div align="center">
 
-**Build. Break. Learn. Improve.**
+### Build. Break. Learn. Improve.
 
-Open to conversations on AI, cybersecurity and EdTech.
+Open to conversations on **AI, cybersecurity and EdTech**.
 
 </div>
