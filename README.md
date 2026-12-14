@@ -17,7 +17,9 @@ Islamabad, Pakistan · [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer
 [Leadership](#03--founder-ceo-and-director) ·
 [Technology](#04--i-build-i-secure-i-question) ·
 [Writing](#05--i-write-what-others-soften) ·
-[Now](#06--what-i-am-building-now)
+[Now](#06--what-i-am-building-now) ·
+[Selected Work](#07--selected-work) ·
+[Work With Me](#08--work-with-me)
 
 </div>
 
@@ -67,13 +69,13 @@ ASTRIV will always be a project in continuity and learning. It is not finished, 
 
 As Founder and Chairperson of ASTRIV, I lead strategy, product direction and ecosystem development across education, artificial intelligence, institutional software, media, publishing, community careers and agency services.
 
-My role is not to decorate a broken system with technology. My role is to rebuild the connection between learning and earning, and to make sure every arm of ASTRIV serves that mission. A school without direction produces confusion. Technology without education produces noise. A company without prepared talent produces complaints. ASTRIV exists to connect all three.
+My role is not to decorate a broken system with technology. It is to rebuild the connection between learning and earning, and to make sure every arm of ASTRIV serves that mission.
 
 ## 04 · I build, I secure, I question
 
 <div align="center">
 
-<img src="assets/pillars-final.svg" width="100%" alt="Animated diagram of artificial intelligence, software engineering and cybersecurity passing through Muhammad Naseer" />
+<img src="assets/pillars-final.svg" width="100%" alt="Artificial intelligence, software engineering and cybersecurity leading to intelligent products, reliable systems and trusted technology" />
 
 </div>
 
@@ -104,6 +106,24 @@ I am focused on machine learning, data engineering and AI products for education
 </div>
 
 > The mission is not complicated. Remove the gap. Build the bridge. Prepare students for the world as it is, then give them the ability to change it.
+
+## 07 · Selected work
+
+**ASTRIV School System.** A Montessori and primary school in Islamabad built around reading, project based learning, STEAM, coding, character and leadership, with December examinations, structured assessment and parent communication running as one system.
+
+**Gradentia AI.** An early access career direction platform being built to help students, parents and schools replace guesswork with evidence, suitable career paths and practical learning roadmaps.
+
+**Institutional software.** Offline first school management covering double entry fee ledgers, automated date sheets and print ready academic documents for schools that cannot depend on constant connectivity.
+
+**Security research.** Web application security, penetration testing, vulnerability research, OSINT and digital forensics, including founding board work with VoiD Phantoms and confidential OSINT and development projects for government and semi government organisations.
+
+**Writing and publishing.** Public writing on Pakistan's digital economy, freelancing, education, careers and artificial intelligence, alongside NextEdge as ASTRIV's publishing arm.
+
+## 08 · Work with me
+
+I am open to serious conversations with schools, companies, founders and institutions working on education, artificial intelligence, software, cybersecurity and the connection between students and real opportunity.
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer).
 
 ---
 
