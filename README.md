@@ -119,6 +119,10 @@ I am focused on machine learning, data engineering and AI products for education
 
 > The mission is not complicated. Remove the gap. Build the bridge. Prepare students for the world as it is, then give them the ability to change it.
 
+## Open source
+
+Merged work in [jwcrypto](https://github.com/latchset/jwcrypto), the Python JSON Web Key library: [key ID handling on import](https://github.com/latchset/jwcrypto/pull/420), credited in the [v1.6.4 release](https://github.com/latchset/jwcrypto/releases/tag/v1.6.4), and [AKP](https://github.com/latchset/jwcrypto/pull/426) and [OKP](https://github.com/latchset/jwcrypto/pull/427) public/private key match verification on import, so a mismatched key pair is rejected instead of silently accepted. Further contributions are under review across security, AI and Linux projects.
+
 ## 07 · Selected work
 
 The clearest proof of the mission is ASTRIV itself, where a school, career guidance, adaptive learning, institutional software, publishing, community careers and agency work are being built as one connected system instead of isolated projects. Gradentia AI is taking shape to give students direction based on evidence rather than pressure, while our institutional software helps schools run fees, examinations and records even where connectivity cannot be trusted.
