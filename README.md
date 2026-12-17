@@ -121,7 +121,17 @@ I am focused on machine learning, data engineering and AI products for education
 
 ## Open source
 
-Merged work in [jwcrypto](https://github.com/latchset/jwcrypto), the Python JSON Web Key library: [key ID handling on import](https://github.com/latchset/jwcrypto/pull/420), credited in the [v1.6.4 release](https://github.com/latchset/jwcrypto/releases/tag/v1.6.4), and [AKP](https://github.com/latchset/jwcrypto/pull/426) and [OKP](https://github.com/latchset/jwcrypto/pull/427) public/private key match verification on import, so a mismatched key pair is rejected instead of silently accepted. Further contributions are under review across security, AI and Linux projects.
+Proof over claims: merged contributions to external projects, refreshed automatically every day. Further work is under review across security, AI and Linux projects.
+
+<!-- MERGED-PRS:START -->
+**3 merged pull requests** in external projects:
+
+| Pull request | Project | Merged |
+| --- | --- | --- |
+| [Verify OKP public/private key match on import](https://github.com/latchset/jwcrypto/pull/427) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-16 |
+| [Verify AKP pub/priv match on import](https://github.com/latchset/jwcrypto/pull/426) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-16 |
+| [Allow setting kid in import_from_pyca](https://github.com/latchset/jwcrypto/pull/420) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-14 |
+<!-- MERGED-PRS:END -->
 
 ## 07 · Selected work
 
