@@ -124,10 +124,13 @@ I am focused on machine learning, data engineering and AI products for education
 Proof over claims: merged contributions to external projects, refreshed automatically every day. Further work is under review across security, AI and Linux projects.
 
 <!-- MERGED-PRS:START -->
-**3 merged pull requests** in external projects:
+**6 merged pull requests** in external projects:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [Fix decryption of empty JWE plaintext](https://github.com/latchset/jwcrypto/pull/431) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-17 |
+| [Fix compact JWS deserialization with b64=false](https://github.com/latchset/jwcrypto/pull/430) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-17 |
+| [Allow importing X448 keys from pyca and PEM](https://github.com/latchset/jwcrypto/pull/429) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-17 |
 | [Verify OKP public/private key match on import](https://github.com/latchset/jwcrypto/pull/427) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-16 |
 | [Verify AKP pub/priv match on import](https://github.com/latchset/jwcrypto/pull/426) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-16 |
 | [Allow setting kid in import_from_pyca](https://github.com/latchset/jwcrypto/pull/420) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-14 |
