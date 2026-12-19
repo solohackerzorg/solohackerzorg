@@ -12,7 +12,7 @@ Islamabad, Pakistan
 
 [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) · [Portfolio](https://solohackerzorg.github.io/) · [HackerRank](https://www.hackerrank.com/profile/realnaseerkhan)
 
-[ASTRIV](#astriv) · [Open source](#open-source) · [Tools I build](#tools-i-build) · [Security and engineering](#security-and-engineering) · [Writing](#writing) · [Work with me](#work-with-me)
+[ASTRIV](#astriv) · [Expertise](#expertise) · [Open source](#open-source) · [Tools I build](#tools-i-build) · [Writing](#writing) · [Work with me](#work-with-me)
 
 </div>
 
@@ -25,6 +25,20 @@ Founder and Chairperson of **ASTRIV**, the Academy of Science, Technology & Rese
 ASTRIV is an education and technology ecosystem, not a single application. It connects a school system, institutional software for schools, community and careers work, and an agency practice across AI, software and cybersecurity. The point is continuity: a student should not be dropped at the exact moment learning turns into earning, and a school should not be asked to deliver modern education on fragile manual systems.
 
 I lead strategy, product direction and ecosystem development at ASTRIV, and I stay close to the classroom side as well as the engineering side. That combination matters. Technology built without understanding students becomes decoration, and education that ignores the market leaves graduates unprepared for it.
+
+<sub>[Back to top](#muhammad-naseer)</sub>
+
+## Expertise
+
+I work at the level where architecture, security and product decisions meet. That means setting technical direction, reviewing systems for how they fail under real users and real attackers, and leading delivery from strategy to shipped software.
+
+**System architecture and software engineering.** I design and lead production systems in Python, TypeScript and JavaScript, with React, Next.js and Node.js on the product side and SQL across MySQL, MariaDB and Oracle underneath. My focus is architecture that survives growth: clean APIs, data models that hold up, Linux based deployment, disciplined Git workflows and code review standards that keep quality high as teams and features expand. This includes institutional software for schools, built offline first for environments where connectivity cannot be trusted.
+
+**Cybersecurity and vulnerability research.** I lead security audits and vulnerability research across web applications, APIs and the software supply chain, with depth in penetration testing, OSINT, digital forensics and threat analysis. My merged work in cryptography and security tooling, including jwcrypto and gosec, reflects how I approach security: read the code, prove the flaw, fix it properly and leave regression tests behind. I am a founding board member of VoiD Phantoms and have worked with multiple government and semi government organisations on OSINT and development projects.
+
+**Artificial intelligence and data.** I direct AI and machine learning work from problem framing to evaluation, using Python with scikit-learn, Pandas and NumPy across classification, regression, clustering and model evaluation. On the data side I build analytics and business intelligence with SQL and Power BI that turn operational data into decisions leadership can act on, rather than dashboards built for decoration.
+
+**Education technology and leadership.** As Founder and Chairperson of ASTRIV, I set strategy and product direction across a school system, institutional software, careers work and an agency practice. I mentor students and engineers, shape curriculum around STEAM, coding and project based learning, and translate between classrooms, companies and technical teams. That translation is the work: knowing what each side actually needs and building the bridge between them.
 
 <sub>[Back to top](#muhammad-naseer)</sub>
 
@@ -58,14 +72,6 @@ Small, focused tools that solve a real problem and run anywhere, most of them wi
 - **[GhostPixel](https://github.com/solohackerzorg/ghostpixel)** is a low level x86 MASM and Irvine32 program for BMP steganography and an XOR based vault, with a compatible browser workspace.
 - **[ScamCheck Pakistan](https://github.com/solohackerzorg/scamcheck-pakistan)** helps people check suspicious WhatsApp messages, SMS, job posts and internship offers, with plain English and Roman Urdu explanations.
 - **[CertVerify](https://github.com/solohackerzorg/certverify)** provides certificate verification with signed tokens and QR codes for schools, institutes and training organisations.
-
-<sub>[Back to top](#muhammad-naseer)</sub>
-
-## Security and engineering
-
-My security work covers web application security, vulnerability research, OSINT and digital forensics. I am a founding board member of VoiD Phantoms, a cybersecurity organisation focused on CTFs, security research and threat analysis, and I have worked with multiple government and semi government organisations on OSINT and development projects.
-
-On the engineering side I build with Python, TypeScript, JavaScript, React, Next.js and Node.js, and I work in machine learning and data with Python, scikit-learn, Pandas, NumPy, SQL and Power BI. The standard I hold both sides to is the same: a system should survive real users, real data and someone patient pulling at its edges.
 
 <sub>[Back to top](#muhammad-naseer)</sub>
 
