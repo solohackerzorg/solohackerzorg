@@ -124,10 +124,11 @@ I am focused on machine learning, data engineering and AI products for education
 Proof over claims: merged contributions to external projects, refreshed automatically every day. Further work is under review across security, AI and Linux projects.
 
 <!-- MERGED-PRS:START -->
-**6 merged pull requests** in external projects:
+**7 merged pull requests** in external projects:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [fix(G102): detect unspecified IPv6 and empty listen addresses](https://github.com/securego/gosec/pull/1887) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-18 |
 | [Fix decryption of empty JWE plaintext](https://github.com/latchset/jwcrypto/pull/431) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-17 |
 | [Fix compact JWS deserialization with b64=false](https://github.com/latchset/jwcrypto/pull/430) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-17 |
 | [Allow importing X448 keys from pyca and PEM](https://github.com/latchset/jwcrypto/pull/429) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-17 |
