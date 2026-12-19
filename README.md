@@ -1,15 +1,8 @@
-<a id="top"></a>
-
 <div align="center">
-
-<sub>TECHNOLOGIST · EDUCATOR · FOUNDER · DIRECTOR</sub>
 
 # Muhammad Naseer
 
-### Founder and Chairperson, ASTRIV
-
-**Artificial Intelligence · Cybersecurity · Education Technology**
-
+Founder and Chairperson, ASTRIV  
 Islamabad, Pakistan
 
 [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) · [Portfolio](https://solohackerzorg.github.io/) · [HackerRank](https://www.hackerrank.com/profile/realnaseerkhan)
@@ -20,33 +13,31 @@ Islamabad, Pakistan
 
 ---
 
-Founder and Chairperson of **ASTRIV**, the Academy of Science, Technology & Research for Innovative Vision, based in Islamabad, Pakistan. My work sits where artificial intelligence, cybersecurity and education meet, and it is driven by one practical question: how do students move from classrooms to real careers, and how do companies find people who can do real work?
+I'm Muhammad Naseer. I run ASTRIV in Islamabad, and most of my work sits somewhere between a classroom and a codebase. That sounds odd until you see the problem up close: students finish school with marks but very little idea of what the market will actually ask of them, while companies keep saying they cannot find people who can do the work. I spend my time on both sides of that gap.
 
 ## ASTRIV
 
-ASTRIV is an education and technology ecosystem, not a single application. It connects a school system, institutional software for schools, community and careers work, and an agency practice across AI, software and cybersecurity. The point is continuity: a student should not be dropped at the exact moment learning turns into earning, and a school should not be asked to deliver modern education on fragile manual systems.
+ASTRIV is the Academy of Science, Technology & Research for Innovative Vision. It started with a school, and the school is still where I learn the most. We teach young children, PG to Class 5, and I see every week how much difference reading habits, confidence and a teacher who explains things properly can make.
 
-I lead strategy, product direction and ecosystem development at ASTRIV, and I stay close to the classroom side as well as the engineering side. That combination matters. Technology built without understanding students becomes decoration, and education that ignores the market leaves graduates unprepared for it.
+Around the school we have built the pieces that were missing. Software for schools that has to keep working when the internet does not, because fee records and exam date sheets cannot wait for a connection. Careers work for older students who are choosing a field, often with nobody at home who has done that job before. And an agency side where we build software and do security work for clients, which keeps us honest about what companies actually need from the people we are trying to prepare.
 
-<sub>[Back to top](#top)</sub>
+I lead the strategy and product direction, but I stay close to the daily work. If a system is awkward for a school clerk or a parent, I hear about it quickly, and that feedback is worth more than any plan written in isolation.
 
 ## Expertise
 
-I work at the level where architecture, security and product decisions meet. That means setting technical direction, reviewing systems for how they fail under real users and real attackers, and leading delivery from strategy to shipped software.
+My technical work is senior level work: deciding how a system should be built, reviewing where it is likely to break, and carrying it through to something people can rely on. I am comfortable being the person who has to make the call and then live with the result.
 
-**System architecture and software engineering.** I design and lead production systems in Python, TypeScript and JavaScript, with React, Next.js and Node.js on the product side and SQL across MySQL, MariaDB and Oracle underneath. My focus is architecture that survives growth: clean APIs, data models that hold up, Linux based deployment, disciplined Git workflows and code review standards that keep quality high as teams and features expand. This includes institutional software for schools, built offline first for environments where connectivity cannot be trusted.
+**Software architecture and engineering.** I design and lead production systems in Python, TypeScript and JavaScript, with React, Next.js and Node.js on the product side and SQL underneath, across MySQL, MariaDB and Oracle. The unglamorous parts get my attention first: data models that will still make sense in two years, APIs that other developers can use without guessing, deployment on Linux, and code review standards that stop quality from depending on whoever happened to write the file. Much of this work is institutional software for schools, built offline first because connectivity in a school office is not something you can assume.
 
-**Cybersecurity and vulnerability research.** I lead security audits and vulnerability research across web applications, APIs and the software supply chain, with depth in penetration testing, OSINT, digital forensics and threat analysis. My merged work in cryptography and security tooling, including jwcrypto and gosec, reflects how I approach security: read the code, prove the flaw, fix it properly and leave regression tests behind. I am a founding board member of VoiD Phantoms and have worked with multiple government and semi government organisations on OSINT and development projects.
+**Cybersecurity and vulnerability research.** I lead security audits and vulnerability research on web applications, APIs and the software supply chain, with hands-on depth in penetration testing, OSINT, digital forensics and threat analysis. My approach is simple to describe and slow to do: read the code, prove the flaw with a test that fails, fix it properly, and leave a regression test behind so it stays fixed. That is how my merged work in jwcrypto and gosec was done. I am also a founding board member of VoiD Phantoms, and I have worked with multiple government and semi government organisations on OSINT and development projects.
 
-**Artificial intelligence and data.** I direct AI and machine learning work from problem framing to evaluation, using Python with scikit-learn, Pandas and NumPy across classification, regression, clustering and model evaluation. On the data side I build analytics and business intelligence with SQL and Power BI that turn operational data into decisions leadership can act on, rather than dashboards built for decoration.
+**Artificial intelligence and data.** I direct machine learning work from framing the problem to evaluating whether the model deserves to be trusted, using Python with scikit-learn, Pandas and NumPy across classification, regression, clustering and model evaluation. On the data side I build reporting and business intelligence with SQL and Power BI. A dashboard nobody opens is decoration. The reports I care about are the ones that change a decision in a meeting.
 
-**Education technology and leadership.** As Founder and Chairperson of ASTRIV, I set strategy and product direction across a school system, institutional software, careers work and an agency practice. I mentor students and engineers, shape curriculum around STEAM, coding and project based learning, and translate between classrooms, companies and technical teams. That translation is the work: knowing what each side actually needs and building the bridge between them.
-
-<sub>[Back to top](#top)</sub>
+**Education technology and leadership.** Running ASTRIV means setting direction across a school, software products, careers work and client delivery, and mentoring the students and engineers in between. I shape curriculum around reading, STEAM, coding and project based learning, and I spend a lot of time translating: what a parent is worried about, what a teacher can actually run in a classroom, what an employer will test in an interview. Those three conversations rarely use the same words, and getting them to meet is most of the job.
 
 ## Open source
 
-I contribute to external projects in security, cryptography, networking and Linux tooling, with further work under review. The list below is refreshed automatically every day, so it reflects merged work rather than claims.
+I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
 **7 merged pull requests** in external projects:
@@ -62,19 +53,13 @@ I contribute to external projects in security, cryptography, networking and Linu
 | [Allow setting kid in import_from_pyca](https://github.com/latchset/jwcrypto/pull/420) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-14 |
 <!-- MERGED-PRS:END -->
 
-<sub>[Back to top](#top)</sub>
-
 ## Writing
 
-On [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) I write about Pakistan's digital economy, freelancing, education, careers and artificial intelligence. Selected pieces include [30 Days to Expose Pakistan's Digital Fraud](https://www.linkedin.com/pulse/30-days-expose-pakistans-digital-fraud-muhammad-n-huizf/) and writing on why talented people stay stuck in the wrong careers while institutions celebrate progress in press releases.
-
-<sub>[Back to top](#top)</sub>
+I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Pakistan's digital economy, freelancing, education and careers. Some of it is uncomfortable reading, including [30 Days to Expose Pakistan's Digital Fraud](https://www.linkedin.com/pulse/30-days-expose-pakistans-digital-fraud-muhammad-n-huizf/). I would rather say a true thing plainly than a safe thing that helps nobody.
 
 ## Work with me
 
-I am open to serious conversations with schools, companies, founders and institutions working on education, artificial intelligence, software, cybersecurity and the connection between students and real opportunity. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer).
-
-<sub>[Back to top](#top)</sub>
+If you run a school, a company or an institution and you are working on education, software, cybersecurity or the route from classroom to career, I am open to a serious conversation. [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) is the fastest way to reach me.
 
 ---
 
@@ -83,7 +68,5 @@ I am open to serious conversations with schools, companies, founders and institu
 **Muhammad Naseer**  
 Founder and Chairperson, ASTRIV  
 Islamabad, Pakistan
-
-<sub>BRIDGING MINDS · BUILDING FUTURES</sub>
 
 </div>
