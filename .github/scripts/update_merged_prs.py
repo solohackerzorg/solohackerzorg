@@ -21,7 +21,10 @@ END = "<!-- MERGED-PRS:END -->"
 
 
 def fetch_merged_prs(owner):
-    query = f"author:{owner} type:pr is:merged -user:{owner}"
+    # is:pr is the search qualifier GitHub honours here; type:pr returned
+    # zero results through some search surfaces. Own repositories are
+    # filtered out in render() so the section stays external-only.
+    query = f"author:{owner} is:pr is:merged"
     items, page = [], 1
     while True:
         params = urllib.parse.urlencode(
@@ -50,6 +53,8 @@ def render(items, limit=LIMIT):
         if not merged_at:
             continue
         repo = it["repository_url"].rsplit("/repos/", 1)[-1]
+        if repo.split("/", 1)[0].lower() == OWNER.lower():
+            continue
         title = it["title"].replace("|", "\\|").strip()
         prs.append((merged_at, repo, it["number"], title, it["html_url"]))
     prs.sort(reverse=True)
