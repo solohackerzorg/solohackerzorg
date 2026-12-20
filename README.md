@@ -69,4 +69,6 @@ If you run a school, a company or an institution and you are working on educatio
 Founder and Chairperson, ASTRIV  
 Islamabad, Pakistan
 
+<img src="https://komarev.com/ghpvc/?username=solohackerzorg&style=flat-square&color=blueviolet" alt="Profile Views" />
+
 </div>
