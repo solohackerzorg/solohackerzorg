@@ -40,10 +40,12 @@ My technical work is senior level work: deciding how a system should be built, r
 I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
-**14 merged pull requests** in external projects:
+**16 merged pull requests** in external projects:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [Verify EC and RSA public/private key match on import](https://github.com/latchset/jwcrypto/pull/428) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
+| [Validate the requested EC curve on cached keys](https://github.com/latchset/jwcrypto/pull/441) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Normalise P-256K alias](https://github.com/latchset/jwcrypto/pull/439) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Reject non-empty signature for alg none](https://github.com/latchset/jwcrypto/pull/438) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Reject importing a key into a non-empty JWK](https://github.com/latchset/jwcrypto/pull/437) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
