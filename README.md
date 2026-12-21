@@ -40,10 +40,18 @@ My technical work is senior level work: deciding how a system should be built, r
 I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
-**17 merged pull requests** in external projects:
+**25 merged pull requests** in external projects, latest 20 shown:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [fix(G103): audit unsafe.Add](https://github.com/securego/gosec/pull/1906) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
+| [fix(G102): check net.ListenTCP and net.ListenUDP with an unspecified IP](https://github.com/securego/gosec/pull/1905) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
+| [Let check_claims=False accept non-object payloads](https://github.com/latchset/jwcrypto/pull/446) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
+| [fix(G204): check os.StartProcess](https://github.com/securego/gosec/pull/1904) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
+| [Invalidate cached keys when the alg member changes](https://github.com/latchset/jwcrypto/pull/447) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
+| [Do not shadow JWK members with instance attributes](https://github.com/latchset/jwcrypto/pull/445) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
+| [fix(G202): detect concatenation when the SQL prefix is a named constant](https://github.com/securego/gosec/pull/1902) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
+| [fix(G108): flag any net/http/pprof import, not only blank imports](https://github.com/securego/gosec/pull/1901) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
 | [fix(vhost): normalize trailing dot in domains](https://github.com/fatedier/frp/pull/5674) | [fatedier/frp](https://github.com/fatedier/frp) | 2026-12-21 |
 | [Verify EC and RSA public/private key match on import](https://github.com/latchset/jwcrypto/pull/428) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Validate the requested EC curve on cached keys](https://github.com/latchset/jwcrypto/pull/441) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
@@ -56,11 +64,6 @@ I contribute to projects I actually use, mostly around security, cryptography, n
 | [Fix generate_similar() for AKP keys](https://github.com/latchset/jwcrypto/pull/434) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [fix(G102): detect unspecified IPv6 and empty listen addresses](https://github.com/securego/gosec/pull/1887) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-18 |
 | [Fix decryption of empty JWE plaintext](https://github.com/latchset/jwcrypto/pull/431) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-17 |
-| [Fix compact JWS deserialization with b64=false](https://github.com/latchset/jwcrypto/pull/430) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-17 |
-| [Allow importing X448 keys from pyca and PEM](https://github.com/latchset/jwcrypto/pull/429) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-17 |
-| [Verify OKP public/private key match on import](https://github.com/latchset/jwcrypto/pull/427) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-16 |
-| [Verify AKP pub/priv match on import](https://github.com/latchset/jwcrypto/pull/426) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-16 |
-| [Allow setting kid in import_from_pyca](https://github.com/latchset/jwcrypto/pull/420) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-14 |
 <!-- MERGED-PRS:END -->
 
 ## Writing
