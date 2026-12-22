@@ -40,10 +40,13 @@ My technical work is senior level work: deciding how a system should be built, r
 I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
-**25 merged pull requests** in external projects, latest 20 shown:
+**28 merged pull requests** in external projects, latest 20 shown:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [Raise ValueError for an empty allowed_algs list](https://github.com/latchset/jwcrypto/pull/444) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
+| [Raise InvalidJWKValue for unsupported EC curves on import](https://github.com/latchset/jwcrypto/pull/443) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
+| [Fix FARM log parsing bounds and signature check](https://github.com/smartmontools/smartmontools/pull/727) | [smartmontools/smartmontools](https://github.com/smartmontools/smartmontools) | 2026-12-21 |
 | [fix(G103): audit unsafe.Add](https://github.com/securego/gosec/pull/1906) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
 | [fix(G102): check net.ListenTCP and net.ListenUDP with an unspecified IP](https://github.com/securego/gosec/pull/1905) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
 | [Let check_claims=False accept non-object payloads](https://github.com/latchset/jwcrypto/pull/446) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
@@ -61,9 +64,6 @@ I contribute to projects I actually use, mostly around security, cryptography, n
 | [Ignore JWKs missing required members in JWKSet import](https://github.com/latchset/jwcrypto/pull/433) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Fix len() and bool() for JWKSet](https://github.com/latchset/jwcrypto/pull/436) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Honour a jti value supplied in default_claims](https://github.com/latchset/jwcrypto/pull/435) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
-| [Fix generate_similar() for AKP keys](https://github.com/latchset/jwcrypto/pull/434) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
-| [fix(G102): detect unspecified IPv6 and empty listen addresses](https://github.com/securego/gosec/pull/1887) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-18 |
-| [Fix decryption of empty JWE plaintext](https://github.com/latchset/jwcrypto/pull/431) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-17 |
 <!-- MERGED-PRS:END -->
 
 ## Writing
