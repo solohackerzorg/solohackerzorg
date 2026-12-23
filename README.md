@@ -40,10 +40,12 @@ My technical work is senior level work: deciding how a system should be built, r
 I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
-**28 merged pull requests** in external projects, latest 20 shown:
+**30 merged pull requests** in external projects, latest 20 shown:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [Reject invalid size when generating oct keys](https://github.com/latchset/jwcrypto/pull/442) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-22 |
+| [unshare: only match a numeric subid owner field when it is all digits](https://github.com/util-linux/util-linux/pull/4852) | [util-linux/util-linux](https://github.com/util-linux/util-linux) | 2026-12-22 |
 | [Raise ValueError for an empty allowed_algs list](https://github.com/latchset/jwcrypto/pull/444) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
 | [Raise InvalidJWKValue for unsupported EC curves on import](https://github.com/latchset/jwcrypto/pull/443) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
 | [Fix FARM log parsing bounds and signature check](https://github.com/smartmontools/smartmontools/pull/727) | [smartmontools/smartmontools](https://github.com/smartmontools/smartmontools) | 2026-12-21 |
@@ -62,8 +64,6 @@ I contribute to projects I actually use, mostly around security, cryptography, n
 | [Reject non-empty signature for alg none](https://github.com/latchset/jwcrypto/pull/438) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Reject importing a key into a non-empty JWK](https://github.com/latchset/jwcrypto/pull/437) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Ignore JWKs missing required members in JWKSet import](https://github.com/latchset/jwcrypto/pull/433) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
-| [Fix len() and bool() for JWKSet](https://github.com/latchset/jwcrypto/pull/436) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
-| [Honour a jti value supplied in default_claims](https://github.com/latchset/jwcrypto/pull/435) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 <!-- MERGED-PRS:END -->
 
 ## Writing
