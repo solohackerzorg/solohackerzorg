@@ -40,10 +40,11 @@ My technical work is senior level work: deciding how a system should be built, r
 I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
-**31 merged pull requests** in external projects, latest 20 shown:
+**32 merged pull requests** in external projects, latest 20 shown:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [Reject duplicate keys in JSON objects](https://github.com/latchset/jwcrypto/pull/448) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-24 |
 | [fix(G201): detect SQL built with fmt.Sprint and fmt.Sprintln](https://github.com/securego/gosec/pull/1931) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-23 |
 | [Reject invalid size when generating oct keys](https://github.com/latchset/jwcrypto/pull/442) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-22 |
 | [unshare: only match a numeric subid owner field when it is all digits](https://github.com/util-linux/util-linux/pull/4852) | [util-linux/util-linux](https://github.com/util-linux/util-linux) | 2026-12-22 |
@@ -63,7 +64,6 @@ I contribute to projects I actually use, mostly around security, cryptography, n
 | [Validate the requested EC curve on cached keys](https://github.com/latchset/jwcrypto/pull/441) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Normalise P-256K alias](https://github.com/latchset/jwcrypto/pull/439) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Reject non-empty signature for alg none](https://github.com/latchset/jwcrypto/pull/438) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
-| [Reject importing a key into a non-empty JWK](https://github.com/latchset/jwcrypto/pull/437) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 <!-- MERGED-PRS:END -->
 
 ## Writing
