@@ -40,10 +40,12 @@ My technical work is senior level work: deciding how a system should be built, r
 I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
-**32 merged pull requests** in external projects, latest 20 shown:
+**34 merged pull requests** in external projects, latest 20 shown:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [Reject short PBES2 salt and invalid p2c on unwrap](https://github.com/latchset/jwcrypto/pull/450) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-25 |
+| [Reject PBKDF2 with zero iterations](https://github.com/latchset/kryoptic/pull/647) | [latchset/kryoptic](https://github.com/latchset/kryoptic) | 2026-12-25 |
 | [Reject duplicate keys in JSON objects](https://github.com/latchset/jwcrypto/pull/448) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-24 |
 | [fix(G201): detect SQL built with fmt.Sprint and fmt.Sprintln](https://github.com/securego/gosec/pull/1931) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-23 |
 | [Reject invalid size when generating oct keys](https://github.com/latchset/jwcrypto/pull/442) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-22 |
@@ -62,8 +64,6 @@ I contribute to projects I actually use, mostly around security, cryptography, n
 | [fix(vhost): normalize trailing dot in domains](https://github.com/fatedier/frp/pull/5674) | [fatedier/frp](https://github.com/fatedier/frp) | 2026-12-21 |
 | [Verify EC and RSA public/private key match on import](https://github.com/latchset/jwcrypto/pull/428) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 | [Validate the requested EC curve on cached keys](https://github.com/latchset/jwcrypto/pull/441) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
-| [Normalise P-256K alias](https://github.com/latchset/jwcrypto/pull/439) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
-| [Reject non-empty signature for alg none](https://github.com/latchset/jwcrypto/pull/438) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 <!-- MERGED-PRS:END -->
 
 ## Writing
