@@ -17,23 +17,23 @@ I'm Muhammad Naseer. I run ASTRIV in Islamabad, and most of my work sits somewhe
 
 ## ASTRIV
 
-ASTRIV is the Academy of Science, Technology & Research for Innovative Vision. It started with a school, and the school is still where I learn the most. We teach young children, PG to Class 5, and I see every week how much difference reading habits, confidence and a teacher who explains things properly can make.
+ASTRIV is the Academy of Science, Technology & Research for Innovative Vision. It works as one education and technology ecosystem, and the education side is still where I learn the most. I see every week how much difference reading habits, confidence and teaching that explains things properly can make.
 
-Around the school we have built the pieces that were missing. Software for schools that has to keep working when the internet does not, because fee records and exam date sheets cannot wait for a connection. Careers work for older students who are choosing a field, often with nobody at home who has done that job before. And an agency side where we build software and do security work for clients, which keeps us honest about what companies actually need from the people we are trying to prepare.
+Around that we have built the pieces that were missing. Software for institutions that has to keep working when the internet does not, because records and schedules cannot wait for a connection. Careers work for older students who are choosing a field, often with nobody at home who has done that job before. And an agency side where we build software and do security work for clients, which keeps us honest about what companies actually need from the people we are trying to prepare.
 
-I lead the strategy and product direction, but I stay close to the daily work. If a system is awkward for a school clerk or a parent, I hear about it quickly, and that feedback is worth more than any plan written in isolation.
+I lead the strategy and product direction, but I stay close to the daily work. If a system is awkward for the people who have to use it every day, I hear about it quickly, and that feedback is worth more than any plan written in isolation.
 
 ## Expertise
 
 My technical work is senior level work: deciding how a system should be built, reviewing where it is likely to break, and carrying it through to something people can rely on. I am comfortable being the person who has to make the call and then live with the result.
 
-**Software architecture and engineering.** I design and lead production systems in Python, TypeScript and JavaScript, with React, Next.js and Node.js on the product side and SQL underneath, across MySQL, MariaDB and Oracle. The unglamorous parts get my attention first: data models that will still make sense in two years, APIs that other developers can use without guessing, deployment on Linux, and code review standards that stop quality from depending on whoever happened to write the file. Much of this work is institutional software for schools, built offline first because connectivity in a school office is not something you can assume.
+**Software architecture and engineering.** I design and lead production systems in Python, TypeScript and JavaScript, with React, Next.js and Node.js on the product side and SQL underneath, across MySQL, MariaDB and Oracle. The unglamorous parts get my attention first: data models that will still make sense in two years, APIs that other developers can use without guessing, deployment on Linux, and code review standards that stop quality from depending on whoever happened to write the file. Much of this work is institutional software, built offline first because connectivity in an office is not something you can assume.
 
-**Cybersecurity and vulnerability research.** I lead security audits and vulnerability research on web applications, APIs and the software supply chain, with hands-on depth in penetration testing, OSINT, digital forensics and threat analysis. My approach is simple to describe and slow to do: read the code, prove the flaw with a test that fails, fix it properly, and leave a regression test behind so it stays fixed. That is how my merged work in jwcrypto and gosec was done. I am also a founding board member of VoiD Phantoms, and I have worked with multiple government and semi government organisations on OSINT and development projects.
+**Cybersecurity and vulnerability research.** I lead security audits and vulnerability research on web applications, APIs and the software supply chain, with hands-on depth in penetration testing, OSINT, digital forensics and threat analysis. My approach is simple to describe and slow to do: read the code, prove the flaw with a test that fails, fix it properly, and leave a regression test behind so it stays fixed. That is how my merged work in jwcrypto and gosec was done, and I am now a collaborator on jwcrypto. I also build open security tools of my own, including [NetDoctor](https://github.com/solohackerzorg/netdoctor), a domain health checker with a [live demo](https://solohackerzorg.github.io/netdoctor/), and [JOSE Lab](https://github.com/solohackerzorg/jose-lab), a client side JWT, JWE and JWK security playground with a [live demo](https://solohackerzorg.github.io/jose-lab/). Both ship with tests and are built for a global audience. I am also a founding board member of VoiD Phantoms, and I have worked with multiple government and semi government organisations on OSINT and development projects.
 
 **Artificial intelligence and data.** I direct machine learning work from framing the problem to evaluating whether the model deserves to be trusted, using Python with scikit-learn, Pandas and NumPy across classification, regression, clustering and model evaluation. On the data side I build reporting and business intelligence with SQL and Power BI. A dashboard nobody opens is decoration. The reports I care about are the ones that change a decision in a meeting.
 
-**Education technology and leadership.** Running ASTRIV means setting direction across a school, software products, careers work and client delivery, and mentoring the students and engineers in between. I shape curriculum around reading, STEAM, coding and project based learning, and I spend a lot of time translating: what a parent is worried about, what a teacher can actually run in a classroom, what an employer will test in an interview. Those three conversations rarely use the same words, and getting them to meet is most of the job.
+**Education technology and leadership.** Running ASTRIV means setting direction across education programmes, software products, careers work and client delivery, and mentoring the students and engineers in between. I shape curriculum around reading, STEAM, coding and project based learning, and I spend a lot of time translating: what a learner is worried about, what an institution can actually run, what an employer will test in an interview. Those three conversations rarely use the same words, and getting them to meet is most of the job.
 
 ## Open source
 
@@ -72,7 +72,7 @@ I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Paki
 
 ## Work with me
 
-If you run a school, a company or an institution and you are working on education, software, cybersecurity or the route from classroom to career, I am open to a serious conversation. [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) is the fastest way to reach me.
+If you lead a company or an institution and you are working on education, software, cybersecurity or the route from learning to career, I am open to a serious conversation. [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) is the fastest way to reach me.
 
 ---
 
