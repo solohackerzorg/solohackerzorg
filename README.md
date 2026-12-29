@@ -40,10 +40,14 @@ My technical work is senior level work: deciding how a system should be built, r
 I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
-**34 merged pull requests** in external projects, latest 20 shown:
+**38 merged pull requests** in external projects, latest 20 shown:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [Skip null SRV records in DNS discovery](https://github.com/latchset/kdcproxy/pull/73) | [latchset/kdcproxy](https://github.com/latchset/kdcproxy) | 2026-12-28 |
+| [Reject truncated proxy messages instead of crashing](https://github.com/latchset/kdcproxy/pull/72) | [latchset/kdcproxy](https://github.com/latchset/kdcproxy) | 2026-12-28 |
+| [Reject non-96-bit IV and truncated tag in AES-GCM](https://github.com/latchset/jwcrypto/pull/453) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-28 |
+| [Reject invalid HKDF and AES encrypt-data derivation parameters](https://github.com/latchset/kryoptic/pull/663) | [latchset/kryoptic](https://github.com/latchset/kryoptic) | 2026-12-28 |
 | [Reject short PBES2 salt and invalid p2c on unwrap](https://github.com/latchset/jwcrypto/pull/450) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-25 |
 | [Reject PBKDF2 with zero iterations](https://github.com/latchset/kryoptic/pull/647) | [latchset/kryoptic](https://github.com/latchset/kryoptic) | 2026-12-25 |
 | [Reject duplicate keys in JSON objects](https://github.com/latchset/jwcrypto/pull/448) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-24 |
@@ -60,10 +64,6 @@ I contribute to projects I actually use, mostly around security, cryptography, n
 | [Invalidate cached keys when the alg member changes](https://github.com/latchset/jwcrypto/pull/447) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
 | [Do not shadow JWK members with instance attributes](https://github.com/latchset/jwcrypto/pull/445) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
 | [fix(G202): detect concatenation when the SQL prefix is a named constant](https://github.com/securego/gosec/pull/1902) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
-| [fix(G108): flag any net/http/pprof import, not only blank imports](https://github.com/securego/gosec/pull/1901) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
-| [fix(vhost): normalize trailing dot in domains](https://github.com/fatedier/frp/pull/5674) | [fatedier/frp](https://github.com/fatedier/frp) | 2026-12-21 |
-| [Verify EC and RSA public/private key match on import](https://github.com/latchset/jwcrypto/pull/428) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
-| [Validate the requested EC curve on cached keys](https://github.com/latchset/jwcrypto/pull/441) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-20 |
 <!-- MERGED-PRS:END -->
 
 ## Writing
