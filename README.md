@@ -2,12 +2,12 @@
 
 # Muhammad Naseer
 
-Founder and Chairperson, ASTRIV  
+Founder and Chairperson of ASTRIV, application security and cryptography researcher, open source collaborator  
 Islamabad, Pakistan
 
-[LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) · [Portfolio](https://solohackerzorg.github.io/) · [HackerRank](https://www.hackerrank.com/profile/realnaseerkhan)
+[Muhammad Naseer on LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) · [Muhammad Naseer portfolio website](https://solohackerzorg.github.io/) · [ASTRIV official website](https://astriv.co/) · [Muhammad Naseer on HackerRank](https://www.hackerrank.com/profile/realnaseerkhan)
 
-[ASTRIV](#astriv) · [Expertise](#expertise) · [Open source](#open-source) · [Writing](#writing) · [Work with me](#work-with-me)
+[ASTRIV](#astriv) · [Expertise](#expertise) · [Open source](#open-source) · [Writing](#writing) · [Questions](#questions) · [Work with me](#work-with-me)
 
 </div>
 
@@ -17,7 +17,7 @@ I'm Muhammad Naseer. I run ASTRIV in Islamabad, and most of my work sits somewhe
 
 ## ASTRIV
 
-ASTRIV is the Academy of Science, Technology & Research for Innovative Vision. It works as one education and technology ecosystem, and the education side is still where I learn the most. I see every week how much difference reading habits, confidence and teaching that explains things properly can make.
+[ASTRIV](https://astriv.co/) is the Academy of Science, Technology & Research for Innovative Vision. It works as one education and technology ecosystem, and the education side is still where I learn the most. I see every week how much difference reading habits, confidence and teaching that explains things properly can make.
 
 Around that we have built the pieces that were missing. Software for institutions that has to keep working when the internet does not, because records and schedules cannot wait for a connection. Careers work for older students who are choosing a field, often with nobody at home who has done that job before. And an agency side where we build software and do security work for clients, which keeps us honest about what companies actually need from the people we are trying to prepare.
 
@@ -29,7 +29,7 @@ My technical work is senior level work: deciding how a system should be built, r
 
 **Software architecture and engineering.** I design and lead production systems in Python, TypeScript and JavaScript, with React, Next.js and Node.js on the product side and SQL underneath, across MySQL, MariaDB and Oracle. The unglamorous parts get my attention first: data models that will still make sense in two years, APIs that other developers can use without guessing, deployment on Linux, and code review standards that stop quality from depending on whoever happened to write the file. Much of this work is institutional software, built offline first because connectivity in an office is not something you can assume.
 
-**Cybersecurity and vulnerability research.** I lead security audits and vulnerability research on web applications, APIs and the software supply chain, with hands-on depth in penetration testing, OSINT, digital forensics and threat analysis. My approach is simple to describe and slow to do: read the code, prove the flaw with a test that fails, fix it properly, and leave a regression test behind so it stays fixed. That is how my merged work in jwcrypto and gosec was done, and I am now a collaborator on jwcrypto. I also build open security tools of my own, including [NetDoctor](https://github.com/solohackerzorg/netdoctor), a domain health checker with a [live demo](https://solohackerzorg.github.io/netdoctor/), and [JOSE Lab](https://github.com/solohackerzorg/jose-lab), a client side JWT, JWE and JWK security playground with a [live demo](https://solohackerzorg.github.io/jose-lab/). Both ship with tests and are built for a global audience. I am also a founding board member of VoiD Phantoms, and I have worked with multiple government and semi government organisations on OSINT and development projects.
+**Cybersecurity and vulnerability research.** I lead security audits and vulnerability research on web applications, APIs and the software supply chain, with hands-on depth in penetration testing, OSINT, digital forensics and threat analysis. My approach is simple to describe and slow to do: read the code, prove the flaw with a test that fails, fix it properly, and leave a regression test behind so it stays fixed. That is how my merged work in jwcrypto and gosec was done, and I am now a collaborator on jwcrypto. I also build open security tools of my own, including [NetDoctor, an open source domain health checker](https://github.com/solohackerzorg/netdoctor) with a [NetDoctor live demo](https://solohackerzorg.github.io/netdoctor/), and [JOSE Lab, a client side JWT, JWE and JWK security playground](https://github.com/solohackerzorg/jose-lab) with a [JOSE Lab live demo](https://solohackerzorg.github.io/jose-lab/). Both ship with tests and are built for a global audience. I am also a founding board member of VoiD Phantoms, and I have worked with multiple government and semi government organisations on OSINT and development projects.
 
 **Artificial intelligence and data.** I direct machine learning work from framing the problem to evaluating whether the model deserves to be trusted, using Python with scikit-learn, Pandas and NumPy across classification, regression, clustering and model evaluation. On the data side I build reporting and business intelligence with SQL and Power BI. A dashboard nobody opens is decoration. The reports I care about are the ones that change a decision in a meeting.
 
@@ -70,6 +70,20 @@ I contribute to projects I actually use, mostly around security, cryptography, n
 
 I write on [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) about Pakistan's digital economy, freelancing, education and careers. Some of it is uncomfortable reading, including [30 Days to Expose Pakistan's Digital Fraud](https://www.linkedin.com/pulse/30-days-expose-pakistans-digital-fraud-muhammad-n-huizf/). I would rather say a true thing plainly than a safe thing that helps nobody.
 
+## Questions
+
+**Who is Muhammad Naseer?**
+Muhammad Naseer is a technologist, educator and the Founder and Chairperson of ASTRIV, based in Islamabad, Pakistan. His work covers application security, cryptography, open source software, artificial intelligence and education technology. His [portfolio website](https://solohackerzorg.github.io/) and [LinkedIn profile](https://www.linkedin.com/in/realmuhammadnaseer) carry the current details.
+
+**What is ASTRIV?**
+[ASTRIV](https://astriv.co/) is the Academy of Science, Technology & Research for Innovative Vision, an education and technology ecosystem and agency in Islamabad. It connects learning, institutional software, careers work and client delivery so students can move from education into real work.
+
+**What does Muhammad Naseer build?**
+He builds and leads education technology, institutional software and security tools, and contributes security and correctness fixes to open source projects such as jwcrypto, where he is a collaborator, plus gosec, kryoptic, kdcproxy, util-linux and smartmontools. His own open tools include NetDoctor for domain health checks and JOSE Lab for JWT, JWE and JWK security testing in the browser.
+
+**How can I work with Muhammad Naseer or ASTRIV?**
+For education, software, cybersecurity or careers work, [connect with Muhammad Naseer on LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) or start from the [ASTRIV website](https://astriv.co/).
+
 ## Work with me
 
 If you lead a company or an institution and you are working on education, software, cybersecurity or the route from learning to career, I am open to a serious conversation. [LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) is the fastest way to reach me.
@@ -82,6 +96,6 @@ If you lead a company or an institution and you are working on education, softwa
 Founder and Chairperson, ASTRIV  
 Islamabad, Pakistan
 
-<img src="https://komarev.com/ghpvc/?username=solohackerzorg&style=flat-square&color=blueviolet" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=solohackerzorg&style=flat-square&color=blueviolet" alt="Muhammad Naseer GitHub profile views counter" />
 
 </div>
