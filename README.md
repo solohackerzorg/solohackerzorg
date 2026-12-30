@@ -7,7 +7,7 @@ Islamabad, Pakistan
 
 [Muhammad Naseer on LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) · [Muhammad Naseer portfolio website](https://solohackerzorg.github.io/) · [ASTRIV official website](https://astriv.co/) · [Muhammad Naseer on HackerRank](https://www.hackerrank.com/profile/realnaseerkhan)
 
-[ASTRIV](#astriv) · [Expertise](#expertise) · [Open source](#open-source) · [Writing](#writing) · [Questions](#questions) · [Work with me](#work-with-me)
+[ASTRIV](#astriv) · [Expertise](#expertise) · [Tools](#tools-i-build) · [Open source](#open-source) · [Writing](#writing) · [Questions](#questions) · [Work with me](#work-with-me)
 
 </div>
 
@@ -34,6 +34,19 @@ My technical work is senior level work: deciding how a system should be built, r
 **Artificial intelligence and data.** I direct machine learning work from framing the problem to evaluating whether the model deserves to be trusted, using Python with scikit-learn, Pandas and NumPy across classification, regression, clustering and model evaluation. On the data side I build reporting and business intelligence with SQL and Power BI. A dashboard nobody opens is decoration. The reports I care about are the ones that change a decision in a meeting.
 
 **Education technology and leadership.** Running ASTRIV means setting direction across education programmes, software products, careers work and client delivery, and mentoring the students and engineers in between. I shape curriculum around reading, STEAM, coding and project based learning, and I spend a lot of time translating: what a learner is worried about, what an institution can actually run, what an employer will test in an interview. Those three conversations rarely use the same words, and getting them to meet is most of the job.
+
+## Tools I build
+
+Alongside client and institutional work, I build small open source tools that solve one problem properly. Each one ships with tests, documentation and a live demo, and each one came from something I kept needing myself.
+
+- **[NetDoctor, open source domain health checker](https://github.com/solohackerzorg/netdoctor)**: DNS, SPF, DKIM, DMARC, TLS and security headers in one command, with category scores and copy-paste fixes. [NetDoctor live demo](https://solohackerzorg.github.io/netdoctor/)
+- **[JOSE Lab, JWT decoder and JOSE security analyzer](https://github.com/solohackerzorg/jose-lab)**: audit JWT, JWE, JWK and JWKS locally in your browser, plus a CLI, GitHub Action and VS Code extension. [JOSE Lab live demo](https://solohackerzorg.github.io/jose-lab/)
+- **[PR Tracker, GitHub pull request tracker CLI](https://github.com/solohackerzorg/pr-tracker)**: every open pull request sorted by action priority, from changes requested and failing checks to stale and approved. [PR Tracker live demo](https://solohackerzorg.github.io/pr-tracker/)
+- **[OrphanDNS, subdomain takeover monitor](https://github.com/solohackerzorg/orphandns)**: automatic subdomain discovery, dangling CNAME detection and claim checks against service fingerprints. [OrphanDNS live demo](https://solohackerzorg.github.io/orphandns/)
+- **[LeakLynx, secret leak guard](https://github.com/solohackerzorg/leaklynx)**: a secrets scanner CLI, GitHub Action and pre-commit hook that catches leaked API keys, tokens, passwords and private keys before they ship. [LeakLynx live demo](https://solohackerzorg.github.io/leaklynx/)
+- **[CertVerify, certificate verification system](https://github.com/solohackerzorg/certverify)**: issue certificates with signed tokens and QR codes, then verify by link or ID with expiry and revocation checks. [CertVerify live demo](https://solohackerzorg.github.io/certverify/)
+- **[ScamCheck Pakistan, scam message checker](https://github.com/solohackerzorg/scamcheck-pakistan)**: paste a suspicious WhatsApp message, SMS, job post or internship offer and see the scam red flags explained in plain English. [ScamCheck Pakistan live demo](https://solohackerzorg.github.io/scamcheck-pakistan/)
+- **[COMSATS Lost and Found](https://github.com/solohackerzorg/comsats-lost-and-found)**: a lost and found system for COMSATS University Islamabad to report, search, match and claim lost items with proof of ownership. [COMSATS Lost and Found live demo](https://solohackerzorg.github.io/comsats-lost-and-found/)
 
 ## Open source
 
@@ -79,7 +92,7 @@ Muhammad Naseer is a technologist, educator and the Founder and Chairperson of A
 [ASTRIV](https://astriv.co/) is the Academy of Science, Technology & Research for Innovative Vision, an education and technology ecosystem and agency in Islamabad. It connects learning, institutional software, careers work and client delivery so students can move from education into real work.
 
 **What does Muhammad Naseer build?**
-He builds and leads education technology, institutional software and security tools, and contributes security and correctness fixes to open source projects such as jwcrypto, where he is a collaborator, plus gosec, kryoptic, kdcproxy, util-linux and smartmontools. His own open tools include NetDoctor for domain health checks and JOSE Lab for JWT, JWE and JWK security testing in the browser.
+He builds and leads education technology, institutional software and security tools, and contributes security and correctness fixes to open source projects such as jwcrypto, where he is a collaborator, plus gosec, kryoptic, kdcproxy, util-linux and smartmontools. His own open source tools include NetDoctor for domain health checks, JOSE Lab for JWT, JWE and JWK security testing in the browser, PR Tracker for pull request triage, OrphanDNS for subdomain takeover monitoring, LeakLynx for secret leak scanning, CertVerify for certificate verification, ScamCheck Pakistan for spotting scam messages, and a lost and found system for COMSATS University Islamabad.
 
 **How can I work with Muhammad Naseer or ASTRIV?**
 For education, software, cybersecurity or careers work, [connect with Muhammad Naseer on LinkedIn](https://www.linkedin.com/in/realmuhammadnaseer) or start from the [ASTRIV website](https://astriv.co/).
