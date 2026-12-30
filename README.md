@@ -40,10 +40,15 @@ My technical work is senior level work: deciding how a system should be built, r
 I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
-**38 merged pull requests** in external projects, latest 20 shown:
+**43 merged pull requests** in external projects, latest 20 shown:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [Return no servers for a missing or reserved realm](https://github.com/latchset/kdcproxy/pull/75) | [latchset/kdcproxy](https://github.com/latchset/kdcproxy) | 2026-12-29 |
+| [Reject duplicate and self-referential crit header entries](https://github.com/latchset/jwcrypto/pull/449) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-29 |
+| [Wrap HOTP counter safely at u64::MAX, verify in constant time](https://github.com/latchset/kryoptic/pull/660) | [latchset/kryoptic](https://github.com/latchset/kryoptic) | 2026-12-29 |
+| [Report padded length for one-shot AES-CBC-PAD encrypt into a short buffer](https://github.com/latchset/kryoptic/pull/659) | [latchset/kryoptic](https://github.com/latchset/kryoptic) | 2026-12-29 |
+| [Fix PIN status flags after failed logins and PIN reset](https://github.com/latchset/kryoptic/pull/665) | [latchset/kryoptic](https://github.com/latchset/kryoptic) | 2026-12-29 |
 | [Skip null SRV records in DNS discovery](https://github.com/latchset/kdcproxy/pull/73) | [latchset/kdcproxy](https://github.com/latchset/kdcproxy) | 2026-12-28 |
 | [Reject truncated proxy messages instead of crashing](https://github.com/latchset/kdcproxy/pull/72) | [latchset/kdcproxy](https://github.com/latchset/kdcproxy) | 2026-12-28 |
 | [Reject non-96-bit IV and truncated tag in AES-GCM](https://github.com/latchset/jwcrypto/pull/453) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-28 |
@@ -59,11 +64,6 @@ I contribute to projects I actually use, mostly around security, cryptography, n
 | [Fix FARM log parsing bounds and signature check](https://github.com/smartmontools/smartmontools/pull/727) | [smartmontools/smartmontools](https://github.com/smartmontools/smartmontools) | 2026-12-21 |
 | [fix(G103): audit unsafe.Add](https://github.com/securego/gosec/pull/1906) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
 | [fix(G102): check net.ListenTCP and net.ListenUDP with an unspecified IP](https://github.com/securego/gosec/pull/1905) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
-| [Let check_claims=False accept non-object payloads](https://github.com/latchset/jwcrypto/pull/446) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
-| [fix(G204): check os.StartProcess](https://github.com/securego/gosec/pull/1904) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
-| [Invalidate cached keys when the alg member changes](https://github.com/latchset/jwcrypto/pull/447) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
-| [Do not shadow JWK members with instance attributes](https://github.com/latchset/jwcrypto/pull/445) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
-| [fix(G202): detect concatenation when the SQL prefix is a named constant](https://github.com/securego/gosec/pull/1902) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
 <!-- MERGED-PRS:END -->
 
 ## Writing
