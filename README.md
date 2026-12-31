@@ -53,10 +53,11 @@ Alongside client and institutional work, I build small open source tools that so
 I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
-**43 merged pull requests** in external projects, latest 20 shown:
+**44 merged pull requests** in external projects, latest 20 shown:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [feat: allow fr-ca and plugin-provided language codes in interactive config](https://github.com/overhangio/tutor/pull/1602) | [overhangio/tutor](https://github.com/overhangio/tutor) | 2026-12-30 |
 | [Return no servers for a missing or reserved realm](https://github.com/latchset/kdcproxy/pull/75) | [latchset/kdcproxy](https://github.com/latchset/kdcproxy) | 2026-12-29 |
 | [Reject duplicate and self-referential crit header entries](https://github.com/latchset/jwcrypto/pull/449) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-29 |
 | [Wrap HOTP counter safely at u64::MAX, verify in constant time](https://github.com/latchset/kryoptic/pull/660) | [latchset/kryoptic](https://github.com/latchset/kryoptic) | 2026-12-29 |
@@ -76,7 +77,6 @@ I contribute to projects I actually use, mostly around security, cryptography, n
 | [Raise InvalidJWKValue for unsupported EC curves on import](https://github.com/latchset/jwcrypto/pull/443) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
 | [Fix FARM log parsing bounds and signature check](https://github.com/smartmontools/smartmontools/pull/727) | [smartmontools/smartmontools](https://github.com/smartmontools/smartmontools) | 2026-12-21 |
 | [fix(G103): audit unsafe.Add](https://github.com/securego/gosec/pull/1906) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
-| [fix(G102): check net.ListenTCP and net.ListenUDP with an unspecified IP](https://github.com/securego/gosec/pull/1905) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
 <!-- MERGED-PRS:END -->
 
 ## Writing
