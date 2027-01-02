@@ -53,10 +53,15 @@ Alongside client and institutional work, I build small open source tools that so
 I contribute to projects I actually use, mostly around security, cryptography, networking and Linux. The list below updates itself every day from merged work, so it stays honest without me touching it.
 
 <!-- MERGED-PRS:START -->
-**44 merged pull requests** in external projects, latest 20 shown:
+**49 merged pull requests** in external projects, latest 20 shown:
 
 | Pull request | Project | Merged |
 | --- | --- | --- |
+| [Make CKA_ALWAYS_AUTHENTICATE unchangeable and private-only](https://github.com/latchset/kryoptic/pull/675) | [latchset/kryoptic](https://github.com/latchset/kryoptic) | 2027-01-02 |
+| [Report required length for C_GetOperationState into a short buffer](https://github.com/latchset/kryoptic/pull/673) | [latchset/kryoptic](https://github.com/latchset/kryoptic) | 2027-01-02 |
+| [Reject read-only copy/destroy of token objects](https://github.com/latchset/kryoptic/pull/658) | [latchset/kryoptic](https://github.com/latchset/kryoptic) | 2027-01-02 |
+| [Reject cross-type curve names in EC/OKP key generation](https://github.com/latchset/jwcrypto/pull/457) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2027-01-02 |
+| [Reject mixed b64 signatures on JWS deserialization](https://github.com/latchset/jwcrypto/pull/458) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2027-01-02 |
 | [feat: allow fr-ca and plugin-provided language codes in interactive config](https://github.com/overhangio/tutor/pull/1602) | [overhangio/tutor](https://github.com/overhangio/tutor) | 2026-12-30 |
 | [Return no servers for a missing or reserved realm](https://github.com/latchset/kdcproxy/pull/75) | [latchset/kdcproxy](https://github.com/latchset/kdcproxy) | 2026-12-29 |
 | [Reject duplicate and self-referential crit header entries](https://github.com/latchset/jwcrypto/pull/449) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-29 |
@@ -72,11 +77,6 @@ I contribute to projects I actually use, mostly around security, cryptography, n
 | [Reject duplicate keys in JSON objects](https://github.com/latchset/jwcrypto/pull/448) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-24 |
 | [fix(G201): detect SQL built with fmt.Sprint and fmt.Sprintln](https://github.com/securego/gosec/pull/1931) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-23 |
 | [Reject invalid size when generating oct keys](https://github.com/latchset/jwcrypto/pull/442) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-22 |
-| [unshare: only match a numeric subid owner field when it is all digits](https://github.com/util-linux/util-linux/pull/4852) | [util-linux/util-linux](https://github.com/util-linux/util-linux) | 2026-12-22 |
-| [Raise ValueError for an empty allowed_algs list](https://github.com/latchset/jwcrypto/pull/444) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
-| [Raise InvalidJWKValue for unsupported EC curves on import](https://github.com/latchset/jwcrypto/pull/443) | [latchset/jwcrypto](https://github.com/latchset/jwcrypto) | 2026-12-21 |
-| [Fix FARM log parsing bounds and signature check](https://github.com/smartmontools/smartmontools/pull/727) | [smartmontools/smartmontools](https://github.com/smartmontools/smartmontools) | 2026-12-21 |
-| [fix(G103): audit unsafe.Add](https://github.com/securego/gosec/pull/1906) | [securego/gosec](https://github.com/securego/gosec) | 2026-12-21 |
 <!-- MERGED-PRS:END -->
 
 ## Writing
